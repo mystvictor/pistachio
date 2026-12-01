@@ -1,0 +1,3290 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f5ee" />
+
+    <title>Pistachio Café-Bistro | Menu</title>
+    <link rel="icon" href="./assets/img/cp-logo.jpg" type="image/webp" />
+
+    <meta
+      name="description"
+      content="Discover the Pistachio Café-Bistro menu. All-day breakfast, appetizers, lite bites, wings, grilled specialties, pasta, ice cream, desserts and cocktails."
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Pistachio Café-Bistro" />
+    <meta property="og:title" content="Pistachio Café-Bistro | Our Menu" />
+    <meta
+      property="og:description"
+      content="Something for every craving. Discover our menu."
+    />
+    <meta property="og:image" content="./assets/img/cp-hero-1-960.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600;700&family=Sacramento&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* ========================================
+           PISTACHIO CAFÉ-BISTRO
+           DIGITAL MENU — MOBILE FIRST
+           Variant A: editorial-first
+        ======================================== */
+
+      :root {
+        --cream: #f7f5ee;
+        --paper: #efede3;
+        --olive: #34432d;
+        --olive-dark: #253222;
+        --sage: #a8b396;
+        --sage-light: #e5e9dc;
+        --ink: #252a23;
+        --muted: #5f6459;
+        --gold: #b49a70;
+        --line: #d7d9cc;
+        --white: #ffffff;
+
+        --serif: "Cormorant Garamond", Georgia, serif;
+        --sans: "DM Sans", Arial, sans-serif;
+        --script: "Sacramento", "Snell Roundhand", cursive;
+
+        --container: 1180px;
+        --gutter: 18px;
+        --bar: 56px;
+        --tap: 44px;
+        --transition: 220ms ease;
+      }
+
+      /* RESET */
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        color-scheme: light;
+        -webkit-text-size-adjust: 100%;
+        scroll-behavior: smooth;
+        scroll-padding-top: calc(var(--bar) + env(safe-area-inset-top));
+      }
+
+      body {
+        margin: 0;
+        background: var(--cream);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      p,
+      figure,
+      ul {
+        margin: 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input {
+        font: inherit;
+        color: inherit;
+      }
+
+      button {
+        cursor: pointer;
+        touch-action: manipulation;
+      }
+
+      a {
+        touch-action: manipulation;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      svg {
+        display: block;
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      ::selection {
+        background: var(--olive);
+        color: var(--cream);
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--olive);
+        outline-offset: 2px;
+      }
+
+      /* LAYOUT */
+
+      .container {
+        width: 100%;
+        max-width: var(--container);
+        margin-inline: auto;
+        padding-inline: var(--gutter);
+      }
+
+      .eyebrow {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      /* SKIP LINK */
+
+      .skip-link {
+        position: fixed;
+        left: 12px;
+        top: -100px;
+        z-index: 100;
+        padding: 12px 16px;
+        min-height: var(--tap);
+        background: var(--olive);
+        color: var(--cream);
+        font-size: 14px;
+        font-weight: 600;
+        transition: top 150ms ease;
+      }
+
+      .skip-link:focus {
+        top: calc(8px + env(safe-area-inset-top));
+      }
+
+      /* ========================================
+           MASTHEAD
+        ======================================== */
+
+      .masthead {
+        padding-top: 8px;
+      }
+
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        min-height: var(--tap);
+        border-bottom: 1px solid var(--line);
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--olive);
+      }
+
+      .topbar-label,
+      .topbar-center,
+      .social-link {
+        font-size: inherit;
+        color: inherit;
+      }
+
+      .topbar-center {
+        display: none;
+        color: var(--muted);
+      }
+
+      .social-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        min-height: var(--tap);
+        padding-inline: 2px;
+        transition: color var(--transition);
+      }
+
+      .social-link svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      .brand {
+        display: flex;
+        justify-content: center;
+        padding-block: 18px 20px;
+      }
+
+      .brand-logo {
+        display: block;
+        width: 148px;
+        height: auto;
+      }
+
+      /* ========================================
+           HERO (mobile: banner + copy)
+        ======================================== */
+
+      .hero {
+        display: block;
+      }
+
+      .hero-media {
+        position: relative;
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        background: var(--sage-light);
+      }
+
+      .hero-image {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center bottom;
+      }
+
+      .hero-copy {
+        padding-block: 22px 26px;
+      }
+
+      .hero-copy h1 {
+        margin-top: 6px;
+        font-family: var(--script);
+        font-size: clamp(48px, 14vw, 66px);
+        font-weight: 400;
+        line-height: 1.08;
+        letter-spacing: 0;
+        color: var(--olive);
+        text-wrap: balance;
+      }
+
+      .hero-copy h1 em {
+        font-style: normal;
+        font-weight: 400;
+        color: #5c6b4d;
+      }
+
+      .hero-lead {
+        margin-top: 12px;
+        max-width: 46ch;
+        font-size: 15px;
+        line-height: 1.7;
+        color: var(--muted);
+        text-wrap: pretty;
+      }
+
+      .hero-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+        min-height: 48px;
+        margin-top: 18px;
+        padding: 0 20px;
+        border: 1px solid var(--olive);
+        color: var(--olive);
+        font-size: 14px;
+        font-weight: 600;
+        transition:
+          background var(--transition),
+          color var(--transition);
+      }
+
+      .hero-button svg {
+        width: 17px;
+        height: 17px;
+      }
+
+      .hero-note {
+        display: none;
+      }
+
+      /* ========================================
+           EDITORIAL DIVIDER
+        ======================================== */
+
+      .editorial-divider {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 4px 0;
+        padding-block: 14px;
+        border-block: 1px solid var(--line);
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--muted);
+        text-align: center;
+      }
+
+      .editorial-divider span:not(:first-child)::before {
+        content: "·";
+        margin-inline: 8px;
+        color: var(--gold);
+      }
+
+      /* ========================================
+           MENU INTRODUCTION
+        ======================================== */
+
+      .menu-intro {
+        padding-block: 28px 22px;
+      }
+
+      .menu-intro h2 {
+        margin-top: 2px;
+        font-family: var(--script);
+        font-size: clamp(58px, 18vw, 84px);
+        font-weight: 400;
+        line-height: 1.05;
+        letter-spacing: 0;
+        color: var(--olive);
+        text-wrap: balance;
+      }
+
+      .menu-intro h2 em {
+        font-style: normal;
+        font-weight: 400;
+      }
+
+      .menu-intro > p {
+        margin-top: 10px;
+        max-width: 44ch;
+        font-size: 15px;
+        line-height: 1.7;
+        color: var(--muted);
+        text-wrap: pretty;
+      }
+
+      /* ========================================
+           STICKY TOOLBAR
+        ======================================== */
+
+      .menu-toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        padding-top: env(safe-area-inset-top);
+        background: var(--cream);
+        border-block: 1px solid var(--line);
+      }
+
+      .toolbar-inner {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        min-height: var(--bar);
+      }
+
+      .rail {
+        position: relative;
+        flex: 1;
+        min-width: 0;
+      }
+
+      .rail::after {
+        content: "";
+        position: absolute;
+        inset-block: 0;
+        right: 0;
+        width: 32px;
+        background: linear-gradient(to right, transparent, var(--cream));
+        pointer-events: none;
+        transition: opacity var(--transition);
+      }
+
+      .rail.at-end::after {
+        opacity: 0;
+      }
+
+      .toolbar-inner[data-mode="search"] .rail {
+        display: none;
+      }
+
+      .category-nav {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        overflow-x: auto;
+        scroll-snap-type: x proximity;
+        scroll-padding-inline: 4px;
+        padding-block: 6px;
+        scrollbar-width: none;
+        touch-action: pan-x;
+      }
+
+      .category-nav::-webkit-scrollbar {
+        display: none;
+      }
+
+      .category-button {
+        flex: 0 0 auto;
+        scroll-snap-align: start;
+        min-height: var(--tap);
+        padding: 0 14px;
+        border: 1px solid var(--line);
+        background: transparent;
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 600;
+        white-space: nowrap;
+        transition:
+          color var(--transition),
+          background var(--transition),
+          border-color var(--transition);
+      }
+
+      .category-button[aria-pressed="true"] {
+        background: var(--olive);
+        border-color: var(--olive);
+        color: var(--cream);
+      }
+
+      .category-button[aria-pressed="true"]:focus-visible {
+        outline-color: var(--cream);
+        outline-offset: -4px;
+      }
+
+      .search-toggle {
+        flex: 0 0 auto;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        width: var(--tap);
+        height: var(--tap);
+        padding-inline: 0;
+        border: 1px solid var(--line);
+        background: transparent;
+        color: var(--olive);
+        font-size: 13px;
+        font-weight: 600;
+        transition: border-color var(--transition);
+      }
+
+      .search-toggle svg {
+        width: 20px;
+        height: 20px;
+      }
+
+      .search-toggle-label {
+        display: none;
+      }
+
+      .search-toggle[aria-expanded="true"] {
+        width: auto;
+        padding-inline: 12px;
+      }
+
+      .search-toggle[aria-expanded="true"] .icon-search {
+        display: none;
+      }
+
+      .search-toggle[aria-expanded="true"] .search-toggle-label {
+        display: inline;
+      }
+
+      /* SEARCH FIELD */
+
+      .search-panel {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .search-field {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-height: var(--tap);
+        padding-inline: 12px;
+        border: 1px solid var(--line);
+        background: var(--paper);
+      }
+
+      .search-field > svg {
+        flex-shrink: 0;
+        width: 18px;
+        height: 18px;
+        color: var(--muted);
+      }
+
+      .search-field input {
+        flex: 1;
+        min-width: 0;
+        padding: 10px 0;
+        border: 0;
+        background: transparent;
+        color: var(--olive);
+        font-size: 16px;
+      }
+
+      .search-field input::placeholder {
+        color: var(--muted);
+        opacity: 1;
+      }
+
+      .search-field input::-webkit-search-cancel-button {
+        display: none;
+      }
+
+      .clear-search {
+        flex-shrink: 0;
+        display: grid;
+        place-items: center;
+        width: var(--tap);
+        height: var(--tap);
+        border: 0;
+        background: transparent;
+        color: var(--olive);
+        font-size: 22px;
+      }
+
+      .menu-status {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding-block: 14px 0;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      /* ========================================
+           MENU SECTIONS
+        ======================================== */
+
+      .menu-section {
+        padding-block: 28px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .section-heading {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+
+      .section-number {
+        flex-shrink: 0;
+        font-family: var(--serif);
+        font-size: 15px;
+        font-style: italic;
+        color: var(--muted);
+      }
+
+      .section-heading h3 {
+        font-family: var(--script);
+        font-size: clamp(38px, 11vw, 52px);
+        font-weight: 400;
+        line-height: 1.05;
+        letter-spacing: 0;
+        color: var(--olive);
+        text-wrap: balance;
+      }
+
+      .section-line {
+        display: none;
+        flex: 1;
+        height: 1px;
+        background: var(--line);
+      }
+
+      .section-layout {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      /* CATEGORY PHOTOGRAPHY */
+
+      .section-visual {
+        min-width: 0;
+      }
+
+      .category-photo {
+        position: relative;
+        aspect-ratio: 2 / 1;
+        overflow: hidden;
+        background: var(--sage-light);
+      }
+
+      .category-photo img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .photo-placeholder {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 8px;
+        padding: 16px;
+        background: radial-gradient(ellipse at center, #e9ecdf, #d9dfce);
+        color: var(--olive);
+        text-align: center;
+      }
+
+      .placeholder-symbol {
+        font-size: 32px;
+        color: #6f7a60;
+      }
+
+      .placeholder-title {
+        font-family: var(--serif);
+        font-size: 22px;
+        font-style: italic;
+      }
+
+      .photo-caption {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        padding-block: 10px;
+        font-size: 12px;
+        font-weight: 500;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      /* DISH LIST */
+
+      .section-dishes {
+        min-width: 0;
+      }
+
+      .dish {
+        padding-block: 16px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .dish:first-child {
+        padding-top: 0;
+      }
+
+      .dish:last-child {
+        border-bottom: 0;
+      }
+
+      .dish-top {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .dish-name {
+        min-width: 0;
+        font-family: var(--serif);
+        font-size: clamp(21px, 5.6vw, 25px);
+        font-weight: 600;
+        line-height: 1.2;
+        color: var(--olive);
+        overflow-wrap: break-word;
+      }
+
+      .dish-price {
+        flex-shrink: 0;
+        font-size: 15px;
+        font-weight: 600;
+        color: var(--olive);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .dish-description {
+        margin-top: 4px;
+        max-width: 48ch;
+        font-size: 15px;
+        line-height: 1.6;
+        color: var(--muted);
+        text-wrap: pretty;
+      }
+
+      .dish-group {
+        padding-block: 18px 8px;
+        border-bottom: 1px solid var(--line);
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      .dish-group:first-child {
+        padding-top: 0;
+      }
+
+      .dish-options {
+        list-style: none;
+        margin-top: 8px;
+        padding: 0 0 0 12px;
+        border-left: 2px solid var(--sage);
+        max-width: 48ch;
+      }
+
+      .dish-option {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        padding-block: 3px;
+        font-size: 14px;
+        line-height: 1.5;
+        color: var(--muted);
+      }
+
+      .option-price {
+        flex-shrink: 0;
+        color: var(--olive);
+        font-weight: 600;
+        white-space: nowrap;
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* EMPTY STATE */
+
+      .empty-state {
+        padding-block: 56px;
+        text-align: center;
+      }
+
+      .empty-symbol {
+        display: block;
+        font-size: 32px;
+        color: #6f7a60;
+      }
+
+      .empty-title {
+        margin-top: 12px;
+        font-family: var(--serif);
+        font-size: clamp(32px, 9vw, 40px);
+        font-weight: 500;
+        color: var(--olive);
+        text-wrap: balance;
+      }
+
+      .empty-state p {
+        margin-top: 8px;
+        font-size: 15px;
+        line-height: 1.7;
+        color: var(--muted);
+      }
+
+      .reset-button {
+        min-height: var(--tap);
+        margin-top: 20px;
+        padding: 0 22px;
+        border: 1px solid var(--olive);
+        background: var(--olive);
+        color: var(--cream);
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      /* DISCLAIMER */
+
+      .menu-disclaimer {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        padding-block: 22px 6px;
+      }
+
+      .disclaimer-symbol {
+        flex-shrink: 0;
+        font-size: 18px;
+        color: #6f7a60;
+      }
+
+      .menu-disclaimer p {
+        max-width: 60ch;
+        font-size: 13px;
+        line-height: 1.7;
+        color: var(--muted);
+      }
+
+      .no-script {
+        padding-block: 20px;
+        font-size: 15px;
+        color: var(--muted);
+      }
+
+      /* ========================================
+           FOOTER
+        ======================================== */
+
+      .footer {
+        margin-top: 28px;
+        padding-top: 32px;
+        background: var(--olive);
+        color: var(--cream);
+        padding-bottom: calc(18px + env(safe-area-inset-bottom));
+      }
+
+      .footer-top {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .footer .eyebrow {
+        color: #c5cdb1;
+      }
+
+      .footer-top h2 {
+        margin-top: 4px;
+        font-family: var(--script);
+        font-size: clamp(50px, 15vw, 68px);
+        font-weight: 400;
+        line-height: 1.08;
+        text-wrap: balance;
+      }
+
+      .footer-top h2 em {
+        font-style: normal;
+        color: #d5dccd;
+      }
+
+      .footer-details {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px 12px;
+        padding-top: 18px;
+        border-top: 1px solid #62715a;
+      }
+
+      .footer-label {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 12px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #c5cdb1;
+      }
+
+      .footer-details p,
+      .footer-details a {
+        font-size: 14px;
+        line-height: 1.7;
+      }
+
+      .footer-details a {
+        display: inline-flex;
+        align-items: center;
+        min-height: var(--tap);
+      }
+
+      .footer-instagram {
+        grid-column: 1 / -1;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-height: 52px;
+        padding: 10px 12px;
+        border: 1px solid #7b8971;
+        transition: background var(--transition);
+      }
+
+      .footer-instagram svg {
+        width: 22px;
+        height: 22px;
+        flex-shrink: 0;
+      }
+
+      .footer-instagram > div {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .footer-instagram > div > span {
+        font-size: 12px;
+        color: #c5cdb1;
+      }
+
+      .footer-instagram strong {
+        font-weight: 500;
+      }
+
+      .external-arrow {
+        margin-left: auto;
+      }
+
+      .footer-brand {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 8px;
+        margin-top: 22px;
+        padding-block: 18px;
+        border-top: 1px solid #62715a;
+      }
+
+      .footer-brand > span {
+        font-family: var(--serif);
+        font-size: clamp(30px, 9vw, 44px);
+        line-height: 1;
+        color: #e1e6d7;
+      }
+
+      .footer-brand small {
+        font-size: 12px;
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+        color: #c5cdb1;
+      }
+
+      .footer-bottom {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+        padding-block: 16px;
+        padding-right: 52px;
+        border-top: 1px solid #62715a;
+        font-size: 12px;
+        color: #c5cdb1;
+      }
+
+      .footer-bottom a {
+        display: inline-flex;
+        align-items: center;
+        min-height: var(--tap);
+      }
+
+      .footer :focus-visible {
+        outline-color: var(--cream);
+      }
+
+      /* BACK TO TOP */
+
+      .back-to-top {
+        position: fixed;
+        right: 14px;
+        bottom: calc(14px + env(safe-area-inset-bottom));
+        z-index: 50;
+        display: grid;
+        place-items: center;
+        width: var(--tap);
+        height: var(--tap);
+        border: 1px solid #839178;
+        background: var(--olive);
+        color: var(--cream);
+        font-size: 20px;
+        box-shadow: 0 4px 18px #00000020;
+      }
+
+      /* ========================================
+           TABLET — 700px and up
+        ======================================== */
+
+      @media (min-width: 700px) {
+        :root {
+          --gutter: 24px;
+        }
+
+        .topbar {
+          display: grid;
+          grid-template-columns: 1fr 1fr 1fr;
+          font-size: 12px;
+        }
+
+        .topbar-center {
+          display: block;
+          text-align: center;
+        }
+
+        .social-link {
+          justify-content: flex-end;
+        }
+
+        .brand {
+          padding-block: 22px 26px;
+        }
+
+        .brand-logo {
+          width: 184px;
+        }
+
+        /* HERO — olive editorial panel */
+
+        .hero {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          align-items: stretch;
+          margin-top: 16px;
+        }
+
+        .hero-media {
+          aspect-ratio: auto;
+          min-height: 420px;
+        }
+
+        .hero-copy {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          padding: 32px;
+          background: var(--olive);
+          color: var(--cream);
+        }
+
+        .hero-copy .eyebrow {
+          color: #c5cdb1;
+        }
+
+        .hero-copy h1 {
+          font-size: clamp(60px, 6.4vw, 88px);
+          color: var(--cream);
+        }
+
+        .hero-copy h1 em {
+          color: #d5dccd;
+        }
+
+        .hero-lead {
+          color: #d5dccd;
+          font-size: 15px;
+        }
+
+        .hero-button {
+          align-self: flex-start;
+          border-color: #d5dccd;
+          color: var(--cream);
+          gap: 30px;
+        }
+
+        .hero-note {
+          display: block;
+          margin-top: 26px;
+          padding-top: 14px;
+          border-top: 1px solid #65725c;
+          font-family: var(--serif);
+          font-size: 17px;
+          font-style: italic;
+          color: #d5dccd;
+        }
+
+        .editorial-divider {
+          gap: 0 22px;
+          padding-block: 20px;
+          border-top: 0;
+          font-size: 12px;
+          letter-spacing: 0.14em;
+        }
+
+        .editorial-divider span:not(:first-child)::before {
+          content: "";
+          margin: 0;
+        }
+
+        .editorial-divider span {
+          position: relative;
+          padding-left: 24px;
+        }
+
+        .editorial-divider span:first-child {
+          padding-left: 0;
+        }
+
+        .editorial-divider span:not(:first-child)::before {
+          content: "";
+          position: absolute;
+          left: 0;
+          top: 50%;
+          width: 4px;
+          height: 4px;
+          margin: 0;
+          background: var(--gold);
+          border-radius: 50%;
+          transform: translateY(-50%);
+        }
+
+        .menu-intro {
+          padding-block: 44px 28px;
+        }
+
+        .menu-intro h2 {
+          font-size: clamp(60px, 8vw, 88px);
+        }
+
+        .menu-intro > p {
+          max-width: 32ch;
+        }
+
+        .menu-status {
+          padding-top: 18px;
+          font-size: 12px;
+        }
+
+        .menu-section {
+          padding-block: 40px;
+        }
+
+        .section-heading {
+          gap: 14px;
+          margin-bottom: 20px;
+        }
+
+        .section-number {
+          font-size: 20px;
+        }
+
+        .section-heading h3 {
+          font-size: clamp(44px, 5vw, 56px);
+        }
+
+        .section-line {
+          display: block;
+        }
+
+        .section-layout {
+          grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+          gap: 28px;
+          align-items: start;
+        }
+
+        .section-visual {
+          position: sticky;
+          top: calc(var(--bar) + 18px);
+        }
+
+        .menu-section:nth-of-type(even) .section-visual {
+          order: 2;
+        }
+
+        .menu-section:nth-of-type(even) .section-dishes {
+          order: 1;
+        }
+
+        .category-photo {
+          aspect-ratio: 5 / 4;
+        }
+
+        .photo-caption {
+          font-size: 12px;
+        }
+
+        .dish {
+          padding-block: 18px;
+        }
+
+        .dish-name {
+          font-size: clamp(23px, 2.4vw, 28px);
+        }
+
+        .menu-disclaimer {
+          padding-block: 26px 8px;
+        }
+
+        .footer {
+          padding-top: 44px;
+        }
+
+        .footer-top {
+          grid-template-columns: 1.2fr 1fr;
+          gap: 40px;
+          align-items: start;
+        }
+
+        .footer-details {
+          border-top: 0;
+          border-left: 1px solid #62715a;
+          padding: 0 0 0 28px;
+          gap: 20px;
+        }
+
+        .footer-top h2 {
+          font-size: clamp(64px, 7vw, 84px);
+        }
+
+        .footer-bottom {
+          padding-right: 0;
+        }
+
+        .photo-caption {
+          font-size: 12px;
+        }
+      }
+
+      /* ========================================
+           DESKTOP — 1000px and up
+        ======================================== */
+
+      @media (min-width: 1000px) {
+        :root {
+          --gutter: 40px;
+          --bar: 64px;
+        }
+
+        .brand-logo {
+          width: 210px;
+        }
+
+        .hero {
+          margin-top: 22px;
+        }
+
+        .hero-media {
+          min-height: 500px;
+        }
+
+        .hero-copy {
+          padding: 40px 44px;
+        }
+
+        .hero-copy h1 {
+          font-size: clamp(58px, 6vw, 86px);
+        }
+
+        .editorial-divider {
+          gap: 0 26px;
+        }
+
+        .menu-section {
+          padding-block: 50px;
+        }
+
+        .section-layout {
+          grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+          gap: 48px;
+        }
+
+        .section-dishes.is-two-col {
+          columns: 2;
+          column-gap: 40px;
+        }
+
+        .section-dishes.is-two-col .dish {
+          padding-block: 11px;
+          break-inside: avoid;
+        }
+
+        .section-dishes.is-two-col .dish:first-child {
+          padding-top: 11px;
+        }
+
+        .section-dishes.is-two-col .dish-group {
+          padding-block: 14px 7px;
+          break-after: avoid;
+        }
+
+        .section-dishes.is-two-col .dish-group:first-child {
+          padding-top: 0;
+        }
+
+        .section-dishes.is-two-col .dish-name {
+          font-size: clamp(19px, 2vw, 23px);
+        }
+
+        .dish-name {
+          font-size: 30px;
+        }
+
+        .dish-description,
+        .dish-option {
+          font-size: 14px;
+        }
+
+        .footer-details {
+          padding-left: 32px;
+        }
+      }
+
+      /* ========================================
+           HOVER-CAPABLE POINTERS ONLY
+        ======================================== */
+
+      @media (hover: hover) and (pointer: fine) {
+        .category-button:hover {
+          color: var(--olive);
+          border-color: var(--olive);
+        }
+
+        .category-button[aria-pressed="true"]:hover {
+          color: var(--cream);
+        }
+
+        .social-link:hover {
+          color: var(--gold);
+        }
+
+        .hero-button:hover {
+          background: var(--cream);
+          color: var(--olive);
+        }
+
+        .footer-instagram:hover {
+          background: var(--olive-dark);
+        }
+
+        .footer-details a:hover {
+          text-decoration: underline;
+        }
+
+        .footer-bottom a:hover {
+          color: var(--white);
+        }
+
+        .category-photo img {
+          transition: transform 600ms ease;
+        }
+
+        .section-visual:hover .category-photo img {
+          transform: scale(1.035);
+        }
+      }
+
+      /* ========================================
+           REDUCED MOTION
+        ======================================== */
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          transition: none !important;
+          animation: none !important;
+        }
+      }
+
+      /* ========================================
+           PRINT
+        ======================================== */
+
+      @media print {
+        @page {
+          margin: 14mm;
+        }
+
+        html {
+          scroll-behavior: auto;
+        }
+
+        body {
+          background: #fff;
+          color: #000;
+          font-size: 11pt;
+        }
+
+        .skip-link,
+        .topbar,
+        .brand,
+        .hero-media,
+        .hero-copy,
+        .editorial-divider,
+        .menu-toolbar,
+        .menu-status,
+        .category-photo,
+        .photo-caption,
+        .empty-state,
+        .back-to-top,
+        .footer-instagram,
+        .footer-brand,
+        .footer-bottom {
+          display: none !important;
+        }
+
+        .menu-section {
+          border-bottom: 1px solid #999;
+          break-inside: avoid;
+          padding-block: 12pt;
+        }
+
+        .section-layout {
+          display: block;
+        }
+
+        .section-visual {
+          position: static;
+        }
+
+        .section-dishes.is-two-col {
+          columns: auto;
+        }
+
+        .dish {
+          padding-block: 6pt;
+          break-inside: avoid;
+        }
+
+        .dish-name {
+          font-size: 14pt;
+        }
+
+        .dish-description,
+        .dish-option {
+          font-size: 9.5pt;
+          color: #333;
+        }
+
+        .footer {
+          background: none;
+          color: #000;
+          margin-top: 0;
+          padding: 12pt 0 0;
+          border-top: 1px solid #999;
+        }
+
+        .footer-top h2,
+        .footer-details p,
+        .footer-details a {
+          color: #000;
+        }
+      }
+
+      /* ========================================
+   RETURN TO NUMERECH PROPOSAL
+======================================== */
+
+      .back-to-offer {
+        position: fixed;
+        left: 14px;
+        bottom: calc(14px + env(safe-area-inset-bottom));
+        z-index: 50;
+
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+
+        min-height: 44px;
+        padding: 0 16px;
+
+        background: var(--olive);
+        color: var(--cream);
+        border: 1px solid #839178;
+        border-radius: 6px;
+
+        font-family: var(--sans);
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        white-space: nowrap;
+
+        box-shadow: 0 4px 18px #00000020;
+
+        transition:
+          background var(--transition),
+          transform var(--transition),
+          box-shadow var(--transition);
+      }
+
+      .back-to-offer svg {
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+      }
+
+      @media (hover: hover) and (pointer: fine) {
+        .back-to-offer:hover {
+          background: var(--olive-dark);
+          color: var(--cream);
+          text-decoration: none;
+          transform: translateY(-2px);
+          box-shadow: 0 6px 20px #00000030;
+        }
+      }
+
+      .back-to-offer:active {
+        transform: translateY(0);
+      }
+
+      @media (min-width: 700px) {
+        .back-to-offer {
+          left: 24px;
+          bottom: 24px;
+          padding-inline: 20px;
+          font-size: 14px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .back-to-offer {
+          transition: none;
+          transform: none;
+        }
+      }
+
+      @media print {
+        .back-to-offer {
+          display: none !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#menu">Skip to the menu</a>
+
+    <!-- ========================================
+         HEADER
+    ======================================== -->
+
+    <header class="masthead" id="top">
+      <div class="topbar container">
+        <span class="topbar-label">Café — Bistro</span>
+
+        <span class="topbar-center">The Menu</span>
+
+        <a
+          class="social-link"
+          href="https://www.instagram.com/pistachiohaiti/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Pistachio on Instagram"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <path d="M17.5 6.5h.01" />
+          </svg>
+
+          <span>Instagram</span>
+        </a>
+      </div>
+
+      <div class="brand container">
+        <img
+          class="brand-logo"
+          src="./assets/img/cp-logo-mark-480.webp"
+          srcset="
+            ./assets/img/cp-logo-mark-240.webp 240w,
+            ./assets/img/cp-logo-mark-480.webp 480w
+          "
+          sizes="(min-width: 1000px) 210px, (min-width: 700px) 184px, 148px"
+          width="480"
+          height="480"
+          alt="Pistachio Café-Bistro"
+          decoding="async"
+        />
+      </div>
+    </header>
+
+    <!-- ========================================
+         HERO
+    ======================================== -->
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img
+          class="hero-image"
+          src="./assets/img/cp-hero-1.jpg"
+          srcset="
+            ./assets/img/cp-hero-1-480.jpg  480w,
+            ./assets/img/cp-hero-1-960.jpg  960w,
+            ./assets/img/cp-hero-1.jpg     1080w
+          "
+          sizes="(min-width: 1000px) 590px, (min-width: 700px) 50vw, 100vw"
+          width="1080"
+          height="1350"
+          alt="A breakfast table at Pistachio with coffee, waffles and fresh fruit"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </div>
+
+      <div class="hero-copy container">
+        <p class="eyebrow">Welcome to Pistachio</p>
+
+        <h1 id="hero-title">Something for every <em>craving.</em></h1>
+
+        <p class="hero-lead">
+          From all-day breakfast and small bites to grilled specialties — find
+          something to savor.
+        </p>
+
+        <a href="#menu" class="hero-button">
+          Explore our menu
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            aria-hidden="true"
+          >
+            <path d="M12 4v16M5 13l7 7 7-7" />
+          </svg>
+        </a>
+
+        <p class="hero-note">Made to be enjoyed.</p>
+      </div>
+    </section>
+
+    <div class="editorial-divider container">
+      <span>All day breakfast</span>
+      <span>Small bites</span>
+      <span>Grilled favorites</span>
+      <span>Chef’s specials</span>
+    </div>
+
+    <!-- ========================================
+         DIGITAL MENU
+    ======================================== -->
+
+    <main id="menu">
+      <section class="menu-intro container" aria-labelledby="menu-title">
+        <p class="eyebrow">Discover our flavors</p>
+
+        <h2 id="menu-title">The <em>Menu.</em></h2>
+
+        <p>
+          Something light, something hearty, something worth coming back for.
+        </p>
+      </section>
+
+      <!-- CATEGORY NAVIGATION -->
+
+      <div class="menu-toolbar" id="menuToolbar">
+        <div class="toolbar-inner container" id="toolbarInner" data-mode="rail">
+          <div class="rail" id="rail">
+            <nav
+              class="category-nav"
+              id="categoryNav"
+              aria-label="Menu categories"
+            >
+              <button
+                class="category-button"
+                type="button"
+                data-category="all"
+                aria-pressed="true"
+              >
+                Full Menu
+              </button>
+              <button
+                class="category-button"
+                type="button"
+                data-category="all-day-breakfast"
+                aria-pressed="false"
+              >
+                All Day Breakfast
+              </button>
+              <button
+                class="category-button"
+                type="button"
+                data-category="appetizers"
+                aria-pressed="false"
+              >
+                Appetizers
+              </button>
+              <button
+                class="category-button"
+                type="button"
+                data-category="lite-bites"
+                aria-pressed="false"
+              >
+                Lite Bites
+              </button>
+              <button
+                class="category-button"
+                type="button"
+                data-category="wings-and-things"
+                aria-pressed="false"
+              >
+                Wings &amp; Things
+              </button>
+              <button
+                class="category-button"
+                type="button"
+                data-category="off-the-grill"
+                aria-pressed="false"
+              >
+                Off the Grill
+              </button>
+              <button
+                class="category-button"
+                type="button"
+                data-category="chef-specials"
+                aria-pressed="false"
+              >
+                Chef’s Specials
+              </button>
+              <button
+                class="category-button"
+                type="button"
+                data-category="pasta"
+                aria-pressed="false"
+              >
+                Pasta
+              </button>
+              <button
+                class="category-button"
+                type="button"
+                data-category="ice-cream"
+                aria-pressed="false"
+              >
+                Ice Cream
+              </button>
+              <button
+                class="category-button"
+                type="button"
+                data-category="desserts"
+                aria-pressed="false"
+              >
+                Desserts
+              </button>
+              <button
+                class="category-button"
+                type="button"
+                data-category="cocktails"
+                aria-pressed="false"
+              >
+                Cocktails &amp; Mocktails
+              </button>
+            </nav>
+          </div>
+
+          <div class="search-panel" id="searchPanel" hidden>
+            <div class="search-field">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                aria-hidden="true"
+              >
+                <circle cx="10.5" cy="10.5" r="6.5" />
+                <path d="m16 16 5 5" />
+              </svg>
+
+              <input
+                type="search"
+                id="menuSearch"
+                name="q"
+                placeholder="Find a dish…"
+                aria-label="Search dishes"
+                autocomplete="off"
+                enterkeyhint="search"
+              />
+
+              <button
+                type="button"
+                id="clearSearch"
+                class="clear-search"
+                aria-label="Clear search"
+                hidden
+              >
+                ×
+              </button>
+            </div>
+          </div>
+
+          <button
+            class="search-toggle"
+            id="searchToggle"
+            type="button"
+            aria-label="Search menu"
+            aria-expanded="false"
+            aria-controls="searchPanel"
+          >
+            <svg
+              class="icon-search"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              aria-hidden="true"
+            >
+              <circle cx="10.5" cy="10.5" r="6.5" />
+              <path d="m16 16 5 5" />
+            </svg>
+
+            <span class="search-toggle-label">Cancel</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- MENU RESULTS -->
+
+      <div class="menu-status container">
+        <span id="menuCount" aria-live="polite">75 dishes to discover</span>
+        <span class="menu-status-label">Pistachio selection</span>
+      </div>
+
+      <div class="menu-sections container" id="menuSections">
+        <section
+          class="menu-section"
+          id="section-all-day-breakfast"
+          data-cat="all-day-breakfast"
+          aria-labelledby="heading-all-day-breakfast"
+        >
+          <div class="section-heading">
+            <span class="section-number" aria-hidden="true">01 /</span>
+            <h3 id="heading-all-day-breakfast">All Day Breakfast</h3>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+          <div class="section-layout">
+            <figure class="section-visual">
+              <div class="category-photo">
+                <div class="photo-placeholder">
+                  <span class="placeholder-symbol" aria-hidden="true">✳</span>
+                  <span class="placeholder-title">All Day Breakfast</span>
+                </div>
+                <img
+                  src="./assets/img/cp-breakfast-2.jpg"
+                  srcset="
+                    ./assets/img/cp-breakfast-2-480.jpg  480w,
+                    ./assets/img/cp-breakfast-2-960.jpg  960w,
+                    ./assets/img/cp-breakfast-2.jpg     1638w
+                  "
+                  sizes="(min-width: 1180px) 470px, (min-width: 700px) 42vw, 100vw"
+                  width="1638"
+                  height="2048"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Illustrative food photography: All Day Breakfast"
+                />
+              </div>
+              <figcaption class="photo-caption">
+                <span>Breakfast, anytime</span><span>Pistachio / 01</span>
+              </figcaption>
+            </figure>
+            <div class="section-dishes">
+              <article
+                class="dish"
+                data-search="build your own omelette  add: ham, cheese, avocado, mushrooms, peppers, onions, bacon."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Build Your Own Omelette</h4>
+                </div>
+                <p class="dish-description">
+                  Add: ham, cheese, avocado, mushrooms, peppers, onions, bacon.
+                </p>
+              </article>
+              <article
+                class="dish"
+                data-search="2x2 breakfast platter  2 eggs (any style), 2 sausages or 2 bacon, with a side of waffle, pancake or toast."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">2x2 Breakfast Platter</h4>
+                </div>
+                <p class="dish-description">
+                  2 eggs (any style), 2 sausages or 2 bacon, with a side of
+                  waffle, pancake or toast.
+                </p>
+              </article>
+              <article
+                class="dish"
+                data-search="bagels   plain cream cheese +$5 eggs, bacon &amp; cheddar cheese +$8 nova lox pile on +$12"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Bagels</h4>
+                </div>
+                <ul class="dish-options">
+                  <li class="dish-option"><span>Plain</span></li>
+                  <li class="dish-option">
+                    <span>Cream Cheese</span
+                    ><span class="option-price">+$5</span>
+                  </li>
+                  <li class="dish-option">
+                    <span>Eggs, Bacon &amp; Cheddar Cheese</span
+                    ><span class="option-price">+$8</span>
+                  </li>
+                  <li class="dish-option">
+                    <span>Nova Lox Pile On</span
+                    ><span class="option-price">+$12</span>
+                  </li>
+                </ul>
+              </article>
+              <article
+                class="dish"
+                data-search="honey croissant   simple ham &amp; cheese +$3 nutty monkey +$9"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Honey Croissant</h4>
+                </div>
+                <ul class="dish-options">
+                  <li class="dish-option"><span>Simple</span></li>
+                  <li class="dish-option">
+                    <span>Ham &amp; Cheese</span
+                    ><span class="option-price">+$3</span>
+                  </li>
+                  <li class="dish-option">
+                    <span>Nutty Monkey</span
+                    ><span class="option-price">+$9</span>
+                  </li>
+                </ul>
+              </article>
+              <article
+                class="dish"
+                data-search="power egg sandwich or croissant  scrambled eggs, cheese, peppers, mushrooms, onions, ham."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Power Egg Sandwich or Croissant</h4>
+                </div>
+                <p class="dish-description">
+                  Scrambled eggs, cheese, peppers, mushrooms, onions, ham.
+                </p>
+              </article>
+              <article class="dish" data-search="chicken &amp; waffles">
+                <div class="dish-top">
+                  <h4 class="dish-name">Chicken &amp; Waffles</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="french toast">
+                <div class="dish-top">
+                  <h4 class="dish-name">French Toast</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="waffles  choice of simple, banana or nutella."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Waffles</h4>
+                </div>
+                <p class="dish-description">
+                  Choice of simple, banana or Nutella.
+                </p>
+              </article>
+              <article
+                class="dish"
+                data-search="avocado &amp; salmon toast  guacamole with two sunny-side-up eggs (one side), guacamole with nova lox salmon and capers (other side)."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Avocado &amp; Salmon Toast</h4>
+                </div>
+                <p class="dish-description">
+                  Guacamole with two sunny-side-up eggs (one side), guacamole
+                  with Nova lox salmon and capers (other side).
+                </p>
+              </article>
+              <article class="dish" data-search="pancakes">
+                <div class="dish-top">
+                  <h4 class="dish-name">Pancakes</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="vegan pancakes">
+                <div class="dish-top">
+                  <h4 class="dish-name">Vegan Pancakes</h4>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="menu-section"
+          id="section-appetizers"
+          data-cat="appetizers"
+          aria-labelledby="heading-appetizers"
+        >
+          <div class="section-heading">
+            <span class="section-number" aria-hidden="true">02 /</span>
+            <h3 id="heading-appetizers">Appetizers</h3>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+          <div class="section-layout">
+            <figure class="section-visual">
+              <div class="category-photo">
+                <div class="photo-placeholder">
+                  <span class="placeholder-symbol" aria-hidden="true">✳</span>
+                  <span class="placeholder-title">Appetizers</span>
+                </div>
+                <img
+                  src="./assets/img/cp-appetizers.jpg"
+                  srcset="
+                    ./assets/img/cp-appetizers-480.jpg  480w,
+                    ./assets/img/cp-appetizers-960.jpg  960w,
+                    ./assets/img/cp-appetizers.jpg     1638w
+                  "
+                  sizes="(min-width: 1180px) 470px, (min-width: 700px) 42vw, 100vw"
+                  width="1638"
+                  height="2048"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Illustrative food photography: Appetizers"
+                />
+              </div>
+              <figcaption class="photo-caption">
+                <span>Small bites</span><span>Pistachio / 02</span>
+              </figcaption>
+            </figure>
+            <div class="section-dishes">
+              <article class="dish" data-search="kibby">
+                <div class="dish-top">
+                  <h4 class="dish-name">Kibby</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="bite size popcorn chicken  served with honey mustard."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Bite Size Popcorn Chicken</h4>
+                </div>
+                <p class="dish-description">Served with honey mustard.</p>
+              </article>
+              <article
+                class="dish"
+                data-search="tangy cajun corn ribs  drizzled with house aioli."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Tangy Cajun Corn Ribs</h4>
+                </div>
+                <p class="dish-description">Drizzled with house aioli.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="menu-section"
+          id="section-lite-bites"
+          data-cat="lite-bites"
+          aria-labelledby="heading-lite-bites"
+        >
+          <div class="section-heading">
+            <span class="section-number" aria-hidden="true">03 /</span>
+            <h3 id="heading-lite-bites">Lite Bites</h3>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+          <div class="section-layout">
+            <figure class="section-visual">
+              <div class="category-photo">
+                <div class="photo-placeholder">
+                  <span class="placeholder-symbol" aria-hidden="true">✳</span>
+                  <span class="placeholder-title">Lite Bites</span>
+                </div>
+                <img
+                  src="./assets/img/cp-lite-bites.jpg"
+                  srcset="
+                    ./assets/img/cp-lite-bites-480.jpg  480w,
+                    ./assets/img/cp-lite-bites-960.jpg  960w,
+                    ./assets/img/cp-lite-bites.jpg     1638w
+                  "
+                  sizes="(min-width: 1180px) 470px, (min-width: 700px) 42vw, 100vw"
+                  width="1638"
+                  height="2048"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Illustrative food photography: Lite Bites"
+                />
+              </div>
+              <figcaption class="photo-caption">
+                <span>Something light</span><span>Pistachio / 03</span>
+              </figcaption>
+            </figure>
+            <div class="section-dishes">
+              <article
+                class="dish"
+                data-search="chicken quesadilla  served with sour cream and guacamole."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Chicken Quesadilla</h4>
+                </div>
+                <p class="dish-description">
+                  Served with sour cream and guacamole.
+                </p>
+              </article>
+              <article
+                class="dish"
+                data-search="ceviche mixto &amp; chips  mixed shrimp and fresh fish."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Ceviche Mixto &amp; Chips</h4>
+                </div>
+                <p class="dish-description">Mixed shrimp and fresh fish.</p>
+              </article>
+              <article class="dish" data-search="salmon tartare">
+                <div class="dish-top">
+                  <h4 class="dish-name">Salmon Tartare</h4>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="menu-section"
+          id="section-wings-and-things"
+          data-cat="wings-and-things"
+          aria-labelledby="heading-wings-and-things"
+        >
+          <div class="section-heading">
+            <span class="section-number" aria-hidden="true">04 /</span>
+            <h3 id="heading-wings-and-things">Wings &amp; Things</h3>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+          <div class="section-layout">
+            <figure class="section-visual">
+              <div class="category-photo">
+                <div class="photo-placeholder">
+                  <span class="placeholder-symbol" aria-hidden="true">✳</span>
+                  <span class="placeholder-title">Wings &amp; Things</span>
+                </div>
+                <img
+                  src="./assets/img/cp-wings.jpg"
+                  srcset="
+                    ./assets/img/cp-wings-480.jpg  480w,
+                    ./assets/img/cp-wings-960.jpg  960w,
+                    ./assets/img/cp-wings.jpg     1638w
+                  "
+                  sizes="(min-width: 1180px) 470px, (min-width: 700px) 42vw, 100vw"
+                  width="1638"
+                  height="2048"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Illustrative food photography: Wings &amp; Things"
+                />
+              </div>
+              <figcaption class="photo-caption">
+                <span>Comfort favorites</span><span>Pistachio / 04</span>
+              </figcaption>
+            </figure>
+            <div class="section-dishes">
+              <article class="dish" data-search="chicken tenders &amp; fries">
+                <div class="dish-top">
+                  <h4 class="dish-name">Chicken Tenders &amp; Fries</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="chicken wings &amp; fries  choice of crispy or grilled."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Chicken Wings &amp; Fries</h4>
+                </div>
+                <p class="dish-description">Choice of crispy or grilled.</p>
+              </article>
+              <article class="dish" data-search="chicken or fish tacos">
+                <div class="dish-top">
+                  <h4 class="dish-name">Chicken or Fish Tacos</h4>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="menu-section"
+          id="section-off-the-grill"
+          data-cat="off-the-grill"
+          aria-labelledby="heading-off-the-grill"
+        >
+          <div class="section-heading">
+            <span class="section-number" aria-hidden="true">05 /</span>
+            <h3 id="heading-off-the-grill">Off the Grill</h3>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+          <div class="section-layout">
+            <figure class="section-visual">
+              <div class="category-photo">
+                <div class="photo-placeholder">
+                  <span class="placeholder-symbol" aria-hidden="true">✳</span>
+                  <span class="placeholder-title">Off the Grill</span>
+                </div>
+                <img
+                  src="./assets/img/cp-grill.jpg"
+                  srcset="
+                    ./assets/img/cp-grill-480.jpg  480w,
+                    ./assets/img/cp-grill-960.jpg  960w,
+                    ./assets/img/cp-grill.jpg     1638w
+                  "
+                  sizes="(min-width: 1180px) 470px, (min-width: 700px) 42vw, 100vw"
+                  width="1638"
+                  height="2048"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Illustrative food photography: Off the Grill"
+                />
+              </div>
+              <figcaption class="photo-caption">
+                <span>From the grill</span><span>Pistachio / 05</span>
+              </figcaption>
+            </figure>
+            <div class="section-dishes">
+              <article
+                class="dish"
+                data-search="churasco &amp; fries  served with chimichurri sauce."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Churasco &amp; Fries</h4>
+                </div>
+                <p class="dish-description">Served with chimichurri sauce.</p>
+              </article>
+              <article
+                class="dish"
+                data-search="steak a la plancha  served with fries."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Steak à la Plancha</h4>
+                </div>
+                <p class="dish-description">Served with fries.</p>
+              </article>
+              <article
+                class="dish"
+                data-search="kafta skewers  served with tabbouleh salad."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Kafta Skewers</h4>
+                </div>
+                <p class="dish-description">Served with tabbouleh salad.</p>
+              </article>
+              <article
+                class="dish"
+                data-search="buttery fish filet  served with jasmine rice or mashed potatoes."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Buttery Fish Filet</h4>
+                </div>
+                <p class="dish-description">
+                  Served with jasmine rice or mashed potatoes.
+                </p>
+              </article>
+              <article
+                class="dish"
+                data-search="grilled honey mustard chicken  served with sauteed vegetables and mashed potatoes."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Grilled Honey Mustard Chicken</h4>
+                </div>
+                <p class="dish-description">
+                  Served with sautéed vegetables and mashed potatoes.
+                </p>
+              </article>
+              <article
+                class="dish"
+                data-search="the stella special  grilled chicken, steamed broccoli and jasmine white rice."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">The Stella Special</h4>
+                </div>
+                <p class="dish-description">
+                  Grilled chicken, steamed broccoli and jasmine white rice.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="menu-section"
+          id="section-chef-specials"
+          data-cat="chef-specials"
+          aria-labelledby="heading-chef-specials"
+        >
+          <div class="section-heading">
+            <span class="section-number" aria-hidden="true">06 /</span>
+            <h3 id="heading-chef-specials">Chef’s Specials</h3>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+          <div class="section-layout">
+            <figure class="section-visual">
+              <div class="category-photo">
+                <div class="photo-placeholder">
+                  <span class="placeholder-symbol" aria-hidden="true">✳</span>
+                  <span class="placeholder-title">Chef’s Specials</span>
+                </div>
+                <img
+                  src="./assets/img/cp-chef-specials.jpg"
+                  srcset="
+                    ./assets/img/cp-chef-specials-480.jpg  480w,
+                    ./assets/img/cp-chef-specials-960.jpg  960w,
+                    ./assets/img/cp-chef-specials.jpg     1638w
+                  "
+                  sizes="(min-width: 1180px) 470px, (min-width: 700px) 42vw, 100vw"
+                  width="1638"
+                  height="2048"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Illustrative food photography: Chef’s Specials"
+                />
+              </div>
+              <figcaption class="photo-caption">
+                <span>Chef’s selection</span><span>Pistachio / 06</span>
+              </figcaption>
+            </figure>
+            <div class="section-dishes">
+              <article
+                class="dish"
+                data-search="curry chicken  served with jasmine white rice."
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Curry Chicken</h4>
+                </div>
+                <p class="dish-description">Served with jasmine white rice.</p>
+              </article>
+              <article class="dish" data-search="creamy meat lasagna">
+                <div class="dish-top">
+                  <h4 class="dish-name">Creamy Meat Lasagna</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="bbq ribs &amp; lemon pepper corn on the cobb"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">
+                    BBQ Ribs &amp; Lemon Pepper Corn on the Cobb
+                  </h4>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="menu-section"
+          id="section-pasta"
+          data-cat="pasta"
+          aria-labelledby="heading-pasta"
+        >
+          <div class="section-heading">
+            <span class="section-number" aria-hidden="true">07 /</span>
+            <h3 id="heading-pasta">Pasta</h3>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+          <div class="section-layout">
+            <figure class="section-visual">
+              <div class="category-photo">
+                <div class="photo-placeholder">
+                  <span class="placeholder-symbol" aria-hidden="true">✳</span>
+                  <span class="placeholder-title">Pasta</span>
+                </div>
+                <img
+                  src="./assets/img/cp-pasta.jpg"
+                  srcset="
+                    ./assets/img/cp-pasta-480.jpg  480w,
+                    ./assets/img/cp-pasta-960.jpg  960w,
+                    ./assets/img/cp-pasta.jpg     1638w
+                  "
+                  sizes="(min-width: 1180px) 470px, (min-width: 700px) 42vw, 100vw"
+                  width="1638"
+                  height="2048"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Illustrative food photography: Pasta"
+                />
+              </div>
+              <figcaption class="photo-caption">
+                <span>Signature sauces</span><span>Pistachio / 07</span>
+              </figcaption>
+            </figure>
+            <div class="section-dishes">
+              <p class="dish-group">Signature Sauces</p>
+              <article class="dish" data-search="bolognaise signature sauces">
+                <div class="dish-top">
+                  <h4 class="dish-name">Bolognaise</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="marinara signature sauces">
+                <div class="dish-top">
+                  <h4 class="dish-name">Marinara</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="alfredo signature sauces">
+                <div class="dish-top">
+                  <h4 class="dish-name">Alfredo</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="truffle garlic alfredo signature sauces"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Truffle Garlic Alfredo</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="pesto signature sauces">
+                <div class="dish-top">
+                  <h4 class="dish-name">Pesto</h4>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="menu-section"
+          id="section-ice-cream"
+          data-cat="ice-cream"
+          aria-labelledby="heading-ice-cream"
+        >
+          <div class="section-heading">
+            <span class="section-number" aria-hidden="true">08 /</span>
+            <h3 id="heading-ice-cream">Ice Cream</h3>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+          <div class="section-layout">
+            <figure class="section-visual">
+              <div class="category-photo">
+                <div class="photo-placeholder">
+                  <span class="placeholder-symbol" aria-hidden="true">✳</span>
+                  <span class="placeholder-title">Ice Cream</span>
+                </div>
+                <img
+                  src="./assets/img/cp-ice-cream.jpg"
+                  srcset="
+                    ./assets/img/cp-ice-cream-480.jpg  480w,
+                    ./assets/img/cp-ice-cream-960.jpg  960w,
+                    ./assets/img/cp-ice-cream.jpg     1638w
+                  "
+                  sizes="(min-width: 1180px) 470px, (min-width: 700px) 42vw, 100vw"
+                  width="1638"
+                  height="2048"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Illustrative food photography: Ice Cream"
+                />
+              </div>
+              <figcaption class="photo-caption">
+                <span>Chill out</span><span>Pistachio / 08</span>
+              </figcaption>
+            </figure>
+            <div class="section-dishes is-two-col">
+              <p class="dish-group">Rolled Ice Cream</p>
+              <article
+                class="dish"
+                data-search="choco-brownie blast rolled ice cream"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Choco-Brownie Blast</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="cookie monster rolled ice cream"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Cookie Monster</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="salted caramel rolled ice cream"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Salted Caramel</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="nutella swirl rolled ice cream"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Nutella Swirl</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="strawberry cheesecake rolled ice cream"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Strawberry Cheesecake</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="snicker doodle rolled ice cream"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Snicker Doodle</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="cookies n’ cream rolled ice cream"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Cookies N’ Cream</h4>
+                </div>
+              </article>
+              <p class="dish-group">Regular Ice Cream</p>
+              <article class="dish" data-search="vanilla regular ice cream">
+                <div class="dish-top">
+                  <h4 class="dish-name">Vanilla</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="chocolate regular ice cream">
+                <div class="dish-top">
+                  <h4 class="dish-name">Chocolate</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="oreo regular ice cream">
+                <div class="dish-top">
+                  <h4 class="dish-name">Oreo</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="strachiatella regular ice cream"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Strachiatella</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="dulce de leche regular ice cream"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Dulce de Leche</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="pistache peyi regular ice cream"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Pistache Peyi</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="strawberry regular ice cream">
+                <div class="dish-top">
+                  <h4 class="dish-name">Strawberry</h4>
+                </div>
+              </article>
+              <p class="dish-group">Soft Serve</p>
+              <article class="dish" data-search="vanilla soft serve">
+                <div class="dish-top">
+                  <h4 class="dish-name">Vanilla</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="chocolate soft serve">
+                <div class="dish-top">
+                  <h4 class="dish-name">Chocolate</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="choco-van mix soft serve">
+                <div class="dish-top">
+                  <h4 class="dish-name">Choco-Van Mix</h4>
+                </div>
+              </article>
+              <p class="dish-group">Milkshakes</p>
+              <article class="dish" data-search="choco-oreo milkshakes">
+                <div class="dish-top">
+                  <h4 class="dish-name">Choco-Oreo</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="cookie monster milkshakes">
+                <div class="dish-top">
+                  <h4 class="dish-name">Cookie Monster</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="the hulk dulce de leche milkshakes"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">The Hulk Dulce de Leche</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="nutella swirl milkshakes">
+                <div class="dish-top">
+                  <h4 class="dish-name">Nutella Swirl</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="snicker doodle milkshakes">
+                <div class="dish-top">
+                  <h4 class="dish-name">Snicker Doodle</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="salted caramel pretzel milkshakes"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Salted Caramel Pretzel</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="strawberry happiness milkshakes"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Strawberry Happiness</h4>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="menu-section"
+          id="section-desserts"
+          data-cat="desserts"
+          aria-labelledby="heading-desserts"
+        >
+          <div class="section-heading">
+            <span class="section-number" aria-hidden="true">09 /</span>
+            <h3 id="heading-desserts">Desserts</h3>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+          <div class="section-layout">
+            <figure class="section-visual">
+              <div class="category-photo">
+                <div class="photo-placeholder">
+                  <span class="placeholder-symbol" aria-hidden="true">✳</span>
+                  <span class="placeholder-title">Desserts</span>
+                </div>
+                <img
+                  src="./assets/img/cp-desserts.jpg"
+                  srcset="
+                    ./assets/img/cp-desserts-480.jpg  480w,
+                    ./assets/img/cp-desserts-960.jpg  960w,
+                    ./assets/img/cp-desserts.jpg     1638w
+                  "
+                  sizes="(min-width: 1180px) 470px, (min-width: 700px) 42vw, 100vw"
+                  width="1638"
+                  height="2048"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Illustrative food photography: Desserts"
+                />
+              </div>
+              <figcaption class="photo-caption">
+                <span>Something sweet</span><span>Pistachio / 09</span>
+              </figcaption>
+            </figure>
+            <div class="section-dishes">
+              <p class="dish-group">Other Desserts</p>
+              <article
+                class="dish"
+                data-search="brownie a la mode other desserts"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Brownie à la mode</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="chocolate cake a la mode other desserts"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Chocolate Cake à la mode</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="carrot cake other desserts">
+                <div class="dish-top">
+                  <h4 class="dish-name">Carrot Cake</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="caramel popcorn &amp; vanilla ice cream other desserts"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">
+                    Caramel Popcorn &amp; Vanilla Ice Cream
+                  </h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="coconut macarons (bag of 3) other desserts"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Coconut Macarons (bag of 3)</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="fried oreos (to share!) other desserts"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Fried Oreos (To Share!)</h4>
+                </div>
+              </article>
+              <p class="dish-group">Crêpes Sucrées</p>
+              <article
+                class="dish"
+                data-search="straw-nana nutella crepes sucrees"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Straw-Nana Nutella</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="double-choco brownie crepes sucrees"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Double-Choco Brownie</h4>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-search="simple a la mode crepes sucrees"
+              >
+                <div class="dish-top">
+                  <h4 class="dish-name">Simple à la mode</h4>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="menu-section"
+          id="section-cocktails"
+          data-cat="cocktails"
+          aria-labelledby="heading-cocktails"
+        >
+          <div class="section-heading">
+            <span class="section-number" aria-hidden="true">10 /</span>
+            <h3 id="heading-cocktails">Cocktails &amp; Mocktails</h3>
+            <span class="section-line" aria-hidden="true"></span>
+          </div>
+          <div class="section-layout">
+            <figure class="section-visual">
+              <div class="category-photo">
+                <div class="photo-placeholder">
+                  <span class="placeholder-symbol" aria-hidden="true">✳</span>
+                  <span class="placeholder-title"
+                    >Cocktails &amp; Mocktails</span
+                  >
+                </div>
+                <img
+                  src="./assets/img/cp-cocktails.jpg"
+                  srcset="
+                    ./assets/img/cp-cocktails-480.jpg  480w,
+                    ./assets/img/cp-cocktails-960.jpg  960w,
+                    ./assets/img/cp-cocktails.jpg     1638w
+                  "
+                  sizes="(min-width: 1180px) 470px, (min-width: 700px) 42vw, 100vw"
+                  width="1638"
+                  height="2048"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Illustrative food photography: Cocktails &amp; Mocktails"
+                />
+              </div>
+              <figcaption class="photo-caption">
+                <span>Also available in mocktails!</span
+                ><span>Pistachio / 10</span>
+              </figcaption>
+            </figure>
+            <div class="section-dishes">
+              <article class="dish" data-search="moscow male">
+                <div class="dish-top">
+                  <h4 class="dish-name">Moscow Male</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="rose froze">
+                <div class="dish-top">
+                  <h4 class="dish-name">Rose Froze</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="magic margarita">
+                <div class="dish-top">
+                  <h4 class="dish-name">Magic Margarita</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="bloody red vodka">
+                <div class="dish-top">
+                  <h4 class="dish-name">Bloody Red Vodka</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="simply mimosa">
+                <div class="dish-top">
+                  <h4 class="dish-name">Simply Mimosa</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="minty mojito">
+                <div class="dish-top">
+                  <h4 class="dish-name">Minty Mojito</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="mojito raspberry">
+                <div class="dish-top">
+                  <h4 class="dish-name">Mojito Raspberry</h4>
+                </div>
+              </article>
+              <article class="dish" data-search="tequila sunrise">
+                <div class="dish-top">
+                  <h4 class="dish-name">Tequila Sunrise</h4>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- EMPTY STATE -->
+
+      <div class="empty-state container" id="emptyState" hidden>
+        <span class="empty-symbol" aria-hidden="true">✳</span>
+
+        <h2 class="empty-title">Nothing on the table.</h2>
+
+        <p>No dishes match your search. Try another keyword or category.</p>
+
+        <button type="button" class="reset-button" id="resetMenu">
+          View the full menu
+        </button>
+      </div>
+
+      <div class="menu-disclaimer container">
+        <span class="disclaimer-symbol" aria-hidden="true">✳</span>
+
+        <p>
+          Please ask our team about prices, availability, ingredients and
+          allergens. Food photographs are for illustration.
+        </p>
+      </div>
+
+      <noscript>
+        <p class="no-script container">
+          Search and category filters need JavaScript. The full menu below is
+          always available.
+        </p>
+      </noscript>
+    </main>
+
+    <!-- ========================================
+         FOOTER
+    ======================================== -->
+
+    <footer class="footer">
+      <div class="footer-inner container">
+        <div class="footer-top">
+          <div>
+            <p class="eyebrow">Until next time</p>
+            <h2>Bon <em>appétit.</em></h2>
+          </div>
+
+          <div class="footer-details">
+            <div>
+              <span class="footer-label">Find us</span>
+              <p>60 Rue Chavannes<br />Pétion-Ville, Port-au-Prince</p>
+            </div>
+
+            <div>
+              <span class="footer-label">Call us</span>
+              <a href="tel:+50929447777">+509 2944-7777</a><br />
+              <a href="tel:+50929497777">+509 2949-7777</a>
+            </div>
+
+            <a
+              class="footer-instagram"
+              href="https://www.instagram.com/pistachiohaiti/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                aria-hidden="true"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <path d="M17.5 6.5h.01" />
+              </svg>
+
+              <div>
+                <span>Find us on Instagram</span>
+                <strong translate="no">@pistachiohaiti</strong>
+              </div>
+
+              <span class="external-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-brand">
+          <span translate="no">PISTACHIO</span>
+          <small>Café — Bistro</small>
+        </div>
+
+        <div class="footer-bottom">
+          <span>Pistachio Café-Bistro · Menu preview</span>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+
+      <!-- RETURN TO NUMERECH PROPOSAL -->
+      <a
+        href="./index.html"
+        class="back-to-offer"
+        lang="fr"
+        aria-label="Retour à la proposition commerciale de Numerech"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M19 12H5M12 19l-7-7 7-7" />
+        </svg>
+
+        <span>Retour à l'offre</span>
+      </a>
+    </footer>
+
+    <button
+      class="back-to-top"
+      id="backToTop"
+      type="button"
+      aria-label="Back to top"
+      hidden
+    >
+      ↑
+    </button>
+
+    <noscript>
+      <style>
+        .search-toggle {
+          display: none !important;
+        }
+      </style>
+    </noscript>
+
+    <!-- ========================================
+         JAVASCRIPT
+    ======================================== -->
+
+    <script>
+      (function () {
+        "use strict";
+
+        var qs = function (selector, context) {
+          return (context || document).querySelector(selector);
+        };
+
+        var qsa = function (selector, context) {
+          return Array.prototype.slice.call(
+            (context || document).querySelectorAll(selector),
+          );
+        };
+
+        var sections = qsa(".menu-section");
+        var totalDishes = qsa(".dish").length;
+
+        var nav = qs("#categoryNav");
+        var rail = qs("#rail");
+        var toolbar = qs("#menuToolbar");
+        var toolbarInner = qs("#toolbarInner");
+        var searchToggle = qs("#searchToggle");
+        var searchPanel = qs("#searchPanel");
+        var searchInput = qs("#menuSearch");
+        var clearSearch = qs("#clearSearch");
+        var countEl = qs("#menuCount");
+        var emptyState = qs("#emptyState");
+        var resetMenu = qs("#resetMenu");
+        var backToTop = qs("#backToTop");
+
+        var state = { category: "all", query: "" };
+        var debounceTimer = null;
+
+        function normalize(value) {
+          return String(value || "")
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .toLowerCase()
+            .trim();
+        }
+
+        function motion() {
+          return window.matchMedia("(prefers-reduced-motion: reduce)").matches
+            ? "auto"
+            : "smooth";
+        }
+
+        function scrollToToolbar() {
+          toolbar.scrollIntoView({ behavior: motion(), block: "start" });
+        }
+
+        function syncUrl() {
+          var url = new URL(window.location.href);
+
+          if (state.category === "all") {
+            url.searchParams.delete("category");
+          } else {
+            url.searchParams.set("category", state.category);
+          }
+
+          if (state.query) {
+            url.searchParams.set("q", state.query);
+          } else {
+            url.searchParams.delete("q");
+          }
+
+          window.history.replaceState(null, "", url);
+        }
+
+        /* ---------- FILTERING ---------- */
+
+        function applyFilters() {
+          var query = normalize(state.query);
+
+          if (query && state.category !== "all") {
+            state.category = "all";
+            syncCategoryButtons();
+          }
+
+          var visibleCount = 0;
+
+          sections.forEach(function (section) {
+            var categoryMatch =
+              state.category === "all" ||
+              section.getAttribute("data-cat") === state.category;
+
+            var dishes = qsa(".dish", section);
+            var sectionCount = 0;
+
+            dishes.forEach(function (dish) {
+              var haystack = dish.getAttribute("data-search") || "";
+              var visible =
+                categoryMatch && (!query || haystack.indexOf(query) !== -1);
+
+              dish.hidden = !visible;
+
+              if (visible) {
+                sectionCount += 1;
+              }
+            });
+
+            var group = null;
+            var groupHasDishes = false;
+            var list = qs(".section-dishes", section);
+
+            Array.prototype.forEach.call(list.children, function (node) {
+              if (node.classList.contains("dish-group")) {
+                if (group) {
+                  group.hidden = !groupHasDishes;
+                }
+                group = node;
+                groupHasDishes = false;
+                return;
+              }
+
+              if (node.classList.contains("dish") && !node.hidden) {
+                groupHasDishes = true;
+              }
+            });
+
+            if (group) {
+              group.hidden = !groupHasDishes;
+            }
+
+            section.hidden = sectionCount === 0;
+            visibleCount += sectionCount;
+          });
+
+          if (visibleCount === totalDishes) {
+            countEl.textContent = totalDishes + " dishes to discover";
+          } else if (visibleCount === 1) {
+            countEl.textContent = "1 dish found";
+          } else {
+            countEl.textContent = visibleCount + " dishes found";
+          }
+
+          emptyState.hidden = visibleCount !== 0;
+          syncUrl();
+        }
+
+        /* ---------- CATEGORY NAVIGATION ---------- */
+
+        function syncCategoryButtons() {
+          qsa(".category-button", nav).forEach(function (button) {
+            button.setAttribute(
+              "aria-pressed",
+              String(button.getAttribute("data-category") === state.category),
+            );
+          });
+        }
+
+        function centerCategory(button) {
+          var target =
+            button.offsetLeft - (nav.clientWidth - button.offsetWidth) / 2;
+
+          nav.scrollTo({
+            left: Math.max(0, target),
+            behavior: motion(),
+          });
+        }
+
+        nav.addEventListener("click", function (event) {
+          var button = event.target.closest(".category-button");
+
+          if (!button) {
+            return;
+          }
+
+          state.category = button.getAttribute("data-category");
+
+          syncCategoryButtons();
+          applyFilters();
+          centerCategory(button);
+          scrollToToolbar();
+        });
+
+        function updateRailFade() {
+          var max = nav.scrollWidth - nav.clientWidth;
+          rail.classList.toggle("at-end", nav.scrollLeft >= max - 2);
+        }
+
+        nav.addEventListener("scroll", updateRailFade, { passive: true });
+
+        /* ---------- SEARCH ---------- */
+
+        function setSearch(open, moveFocus) {
+          searchPanel.hidden = !open;
+          toolbarInner.setAttribute("data-mode", open ? "search" : "rail");
+          searchToggle.setAttribute("aria-expanded", String(open));
+          searchToggle.setAttribute(
+            "aria-label",
+            open ? "Cancel search" : "Search menu",
+          );
+
+          if (open) {
+            if (moveFocus !== false) {
+              searchInput.focus({ preventScroll: true });
+            }
+            return;
+          }
+
+          searchInput.value = "";
+          clearSearch.hidden = true;
+          state.query = "";
+          applyFilters();
+        }
+
+        searchToggle.addEventListener("click", function () {
+          setSearch(searchToggle.getAttribute("aria-expanded") !== "true");
+        });
+
+        searchInput.addEventListener("input", function () {
+          clearSearch.hidden = searchInput.value.length === 0;
+
+          window.clearTimeout(debounceTimer);
+          debounceTimer = window.setTimeout(function () {
+            state.query = searchInput.value;
+            applyFilters();
+          }, 120);
+        });
+
+        searchInput.addEventListener("keydown", function (event) {
+          if (event.key === "Escape") {
+            setSearch(false);
+            searchToggle.focus();
+          }
+        });
+
+        clearSearch.addEventListener("click", function () {
+          searchInput.value = "";
+          clearSearch.hidden = true;
+          state.query = "";
+          searchInput.focus();
+          applyFilters();
+        });
+
+        /* ---------- RESET ---------- */
+
+        resetMenu.addEventListener("click", function () {
+          state.category = "all";
+          state.query = "";
+
+          searchInput.value = "";
+          clearSearch.hidden = true;
+
+          syncCategoryButtons();
+          nav.scrollTo({ left: 0, behavior: motion() });
+          applyFilters();
+          scrollToToolbar();
+        });
+
+        /* ---------- BACK TO TOP ---------- */
+
+        function updateBackToTop() {
+          backToTop.hidden = window.scrollY < 600;
+        }
+
+        window.addEventListener("scroll", updateBackToTop, { passive: true });
+
+        backToTop.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: motion() });
+        });
+
+        /* ---------- IMAGE FALLBACKS ---------- */
+
+        qsa(".category-photo img").forEach(function (image) {
+          var remove = function () {
+            image.remove();
+          };
+
+          image.addEventListener("error", remove);
+
+          if (image.complete && image.naturalWidth === 0) {
+            remove();
+          }
+        });
+
+        /* ---------- INITIALISE ---------- */
+
+        function readUrl() {
+          var params = new URLSearchParams(window.location.search);
+          var category = params.get("category");
+          var query = params.get("q");
+
+          if (
+            category &&
+            qs('.category-button[data-category="' + category + '"]', nav)
+          ) {
+            state.category = category;
+          }
+
+          if (query) {
+            state.query = query;
+            searchInput.value = query;
+            clearSearch.hidden = false;
+            setSearch(true, false);
+          }
+        }
+
+        readUrl();
+        syncCategoryButtons();
+        applyFilters();
+        updateRailFade();
+        updateBackToTop();
+
+        window.addEventListener("resize", updateRailFade, { passive: true });
+      })();
+    </script>
+  </body>
+</html>
