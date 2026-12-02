@@ -2,8 +2,16 @@
 <html lang="fr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
     <meta name="theme-color" content="#f5f7fa" />
+    <link
+      rel="icon"
+      href="https://dinepa.numerech.net/logo-numerech.png"
+      type="image/png"
+    />
     <title>Numerech — Proposition commerciale | Pistachio</title>
     <meta
       name="description"
@@ -26,12 +34,12 @@
 
     <meta
       property="og:image"
-      content="https://pistachio.numerech.net/assets/img/proposal-preview.jpg"
+      content="https://pistachio.numerech.net/assets/img/cp-hero-1-960.jpg"
     />
 
-    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:width" content="960" />
 
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:height" content="1200" />
 
     <meta property="og:image:type" content="image/jpeg" />
 
@@ -54,921 +62,1043 @@
     />
     <style>
       :root {
-    --ink: #172634;
-    --muted: #526474;
-    --blue: #16749e;
-    --red: #df3834;
-    --line: #dce4eb;
-    --paper: #f5f7fa;
-    --olive: #34432d;
-    --white: #fff;
-
-    /* Vibrant demonstration CTA */
-    --cta-blue: #2563eb;
-    --cta-blue-hover: #1d4ed8;
-}
-
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 90px;
-}
-
-body {
-    margin: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font: 16px/1.65 "DM Sans", Arial, sans-serif;
-}
-
-h1,
-h2,
-h3,
-p {
-    margin: 0;
-}
-
-h1,
-h2,
-h3 {
-    font-family: Manrope, Arial, sans-serif;
-    line-height: 1.16;
-}
-
-a {
-    color: inherit;
-}
-
-button,
-a {
-    touch-action: manipulation;
-}
-
-a:focus-visible,
-button:focus-visible {
-    outline: 3px solid #16749e;
-    outline-offset: 4px;
-}
-
-.wrap {
-    max-width: 1180px;
-    padding: 0 28px;
-    margin: auto;
-}
-
-/* ========================================
-   HEADER
-======================================== */
-
-.top {
-    background: #fff;
-    border-bottom: 1px solid var(--line);
-}
-
-.top .wrap {
-    min-height: 86px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-}
-
-.logo {
-    width: 190px;
-    max-width: 100%;
-    height: auto;
-    display: block;
-}
-
-.meta,
-.eyebrow {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--blue);
-}
-
-.meta {
-    text-align: right;
-    color: var(--muted);
-}
-
-/* ========================================
-   HERO
-======================================== */
-
-.hero {
-    padding: 72px 0 48px;
-}
-
-.hero-grid {
-    display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
-    gap: 48px;
-    align-items: center;
-}
-
-.hero h1 {
-    font-size: clamp(38px, 5.2vw, 68px);
-    letter-spacing: -0.055em;
-    margin: 17px 0 22px;
-}
-
-.hero h1 span {
-    color: var(--blue);
-}
-
-.lead {
-    font-size: 18px;
-    color: var(--muted);
-    max-width: 57ch;
-}
-
-.actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 28px;
-}
-
-/* ========================================
-   BUTTONS
-======================================== */
-
-.btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    min-height: 50px;
-    padding: 12px 20px;
-    border: 1px solid var(--blue);
-    background: var(--blue);
-    color: white;
-    text-decoration: none;
-    font-weight: 700;
-    border-radius: 5px;
-    transition: background 0.2s;
-}
-
-.btn:hover {
-    background: #115a7b;
-}
-
-.btn.secondary {
-    background: transparent;
-    color: var(--blue);
-}
-
-.btn.secondary:hover {
-    background: #e5f0f5;
-}
-
-.note {
-    font-size: 13px;
-    color: var(--muted);
-    margin-top: 14px;
-}
-
-/* ========================================
-   SHOWCASE
-======================================== */
-
-.showcase {
-    background: #e7ebdf;
-    padding: 24px;
-    border: 1px solid #d4dbce;
-    position: relative;
-}
-
-.showcase-top {
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    color: var(--olive);
-    text-transform: uppercase;
-    margin-bottom: 22px;
-}
-
-.phone {
-    width: min(240px, 100%);
-    margin: auto;
-    border: 7px solid #25312a;
-    border-radius: 26px;
-    overflow: hidden;
-    background: #f7f5ee;
-    box-shadow: 0 20px 35px #25312a26;
-}
-
-.phone-head {
-    padding: 18px 12px;
-    text-align: center;
-}
-
-.phone-head img {
-    display: block;
-    width: 90px;
-    height: 90px;
-    object-fit: contain;
-    margin: auto;
-}
-
-.phone-photo {
-    width: 100%;
-    height: 140px;
-    object-fit: cover;
-    display: block;
-    background: #d6dec9;
-}
-
-.phone-copy {
-    padding: 16px;
-}
-
-.phone-copy h3 {
-    font: italic 27px/1.15 Georgia, serif;
-    color: var(--olive);
-}
-
-.phone-copy p {
-    font-size: 11px;
-    margin-top: 8px;
-    color: #5f6459;
-}
-
-.mini-rail {
-    display: flex;
-    gap: 6px;
-    margin-top: 14px;
-    overflow: hidden;
-    white-space: nowrap;
-}
-
-.mini-rail span {
-    font-size: 9px;
-    border: 1px solid #bcc4b4;
-    padding: 5px 8px;
-    color: var(--olive);
-}
-
-.mini-rail span:first-child {
-    background: var(--olive);
-    color: white;
-}
-
-.phone-bottom {
-    padding: 10px 16px;
-    border-top: 1px solid #d7d9cc;
-    font: italic 19px Georgia, serif;
-    color: var(--olive);
-}
-
-.showcase-caption {
-    text-align: center;
-    font-size: 12px;
-    color: var(--olive);
-    margin-top: 20px;
-}
-
-/* ========================================
-   KEY FIGURES
-======================================== */
-
-.facts {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    border: 1px solid var(--line);
-    background: white;
-}
-
-.fact {
-    padding: 24px 28px;
-}
-
-.fact + .fact {
-    border-left: 1px solid var(--line);
-}
-
-.fact strong {
-    display: block;
-    font: 800 32px Manrope, sans-serif;
-    color: var(--blue);
-}
-
-.fact span {
-    font-size: 13px;
-    color: var(--muted);
-}
-
-/* ========================================
-   SECTIONS
-======================================== */
-
-.section {
-    padding: 62px 0;
-    border-bottom: 1px solid var(--line);
-}
-
-.section-head {
-    display: grid;
-    grid-template-columns: 54px 1fr;
-    gap: 15px;
-    margin-bottom: 26px;
-}
-
-.num {
-    font: 700 18px Manrope, sans-serif;
-    color: var(--red);
-    padding-top: 5px;
-}
-
-.section h2 {
-    font-size: clamp(27px, 3.5vw, 40px);
-    letter-spacing: -0.035em;
-    margin: 6px 0 10px;
-}
-
-.section-head p {
-    max-width: 75ch;
-    color: var(--muted);
-}
-
-/* ========================================
-   FEATURE CARDS
-======================================== */
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 14px;
-}
-
-.card {
-    background: #fff;
-    border: 1px solid var(--line);
-    padding: 26px;
-}
-
-.card svg {
-    width: 28px;
-    height: 28px;
-    stroke: var(--blue);
-    fill: none;
-    stroke-width: 1.6;
-    margin-bottom: 18px;
-}
-
-.card h3 {
-    font-size: 19px;
-    margin-bottom: 10px;
-}
-
-.card p {
-    font-size: 14px;
-    color: var(--muted);
-}
-
-/* ========================================
-   DEMONSTRATION
-======================================== */
-
-.demo {
-    background: #172634;
-    color: white;
-    padding: 32px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-}
-
-.demo h3 {
-    font-size: 25px;
-    margin-bottom: 8px;
-}
-
-.demo p {
-    color: #c5d3df;
-    max-width: 60ch;
-}
-
-/* UPDATED — Ouvrir la démonstration */
-
-.demo .btn {
-    flex-shrink: 0;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-
-    background: var(--cta-blue);
-    color: var(--white);
-    border: 1px solid var(--cta-blue);
-    border-radius: 8px;
-
-    min-height: 54px;
-    padding: 14px 24px;
-
-    font-size: 15px;
-    font-weight: 700;
-    text-align: center;
-    text-decoration: none;
-    white-space: nowrap;
-
-    box-shadow: 0 4px 16px rgba(37, 99, 235, 0.3);
-
-    transition:
-        background 0.2s ease,
-        border-color 0.2s ease,
-        box-shadow 0.2s ease,
-        transform 0.2s ease;
-}
-
-.demo .btn:hover {
-    background: var(--cta-blue-hover);
-    border-color: var(--cta-blue-hover);
-    color: var(--white);
-    text-decoration: none;
-    box-shadow: 0 6px 24px rgba(37, 99, 235, 0.45);
-    transform: translateY(-2px);
-}
-
-.demo .btn:active {
-    transform: translateY(0);
-}
-
-.demo .btn:focus-visible {
-    outline: 3px solid #93c5fd;
-    outline-offset: 4px;
-}
-
-.demo .btn svg {
-    width: 18px;
-    height: 18px;
-    flex-shrink: 0;
-}
-
-/* ========================================
-   PRICING
-======================================== */
-
-.pricing {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-}
-
-.price-card {
-    background: white;
-    border: 1px solid var(--line);
-    padding: 30px;
-}
-
-.price-card.monthly {
-    background: #172634;
-    color: white;
-    border-color: #172634;
-}
-
-.price-card.monthly .eyebrow,
-.price-card.monthly .sub,
-.price-card.monthly li {
-    color: #d1dce6;
-}
-
-.amount {
-    font: 800 clamp(44px, 6vw, 60px)/1 Manrope, sans-serif;
-    letter-spacing: -0.055em;
-    margin: 18px 0 8px;
-}
-
-.amount small {
-    font: 600 15px "DM Sans", sans-serif;
-    letter-spacing: 0;
-}
-
-.sub {
-    color: var(--muted);
-    font-size: 14px;
-}
-
-.price-card ul {
-    padding: 18px 0 0;
-    margin: 20px 0 0;
-    border-top: 1px solid var(--line);
-    list-style: none;
-}
-
-.price-card li {
-    position: relative;
-    padding: 6px 0 6px 24px;
-    font-size: 15px;
-    color: var(--muted);
-}
-
-.price-card li:before {
-    content: "✓";
-    position: absolute;
-    left: 0;
-    color: var(--blue);
-    font-weight: 700;
-}
-
-.monthly li:before {
-    color: #81c8e8;
-}
-
-.total {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    background: #e4edf3;
-    padding: 20px 26px;
-    margin-top: 16px;
-}
-
-.total strong {
-    font: 800 25px Manrope, sans-serif;
-    white-space: nowrap;
-}
-
-/* ========================================
-   IMPLEMENTATION STEPS
-======================================== */
-
-.steps {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-}
-
-.step {
-    border-top: 2px solid var(--blue);
-    padding: 18px 0;
-}
-
-.step small {
-    color: var(--blue);
-    font-weight: 700;
-}
-
-.step h3 {
-    font-size: 20px;
-    margin: 10px 0;
-}
-
-.step p {
-    font-size: 14px;
-    color: var(--muted);
-}
-
-/* ========================================
-   CLOSING SECTION
-======================================== */
-
-.closing {
-    padding: 48px 0;
-}
-
-.closing-panel {
-    background: white;
-    border: 1px solid var(--line);
-    padding: 32px;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 22px;
-    align-items: center;
-}
-
-.closing h2 {
-    font-size: 30px;
-    margin: 8px 0 12px;
-}
-
-.closing p {
-    color: var(--muted);
-}
-
-/* ========================================
-   FOOTER
-======================================== */
-
-footer {
-    background: white;
-    border-top: 1px solid var(--line);
-    padding: 24px 0;
-}
-
-.foot {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    font-size: 12px;
-    color: var(--muted);
-}
-
-.foot img {
-    width: 130px;
-}
-
-.foot-info {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-}
-
-.foot-email {
-    color: var(--blue);
-    font-size: 14px;
-    font-weight: 600;
-    text-decoration: none;
-}
-
-.foot-email:hover {
-    text-decoration: underline;
-}
-
-/* ========================================
-   PRINT BUTTON
-======================================== */
-
-.print {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    min-height: 44px;
-    padding: 10px 16px;
-    border: 1px solid var(--blue);
-    border-radius: 5px;
-    background: var(--blue);
-    color: var(--white);
-    font: inherit;
-    font-size: 13px;
-    font-weight: 700;
-    text-decoration: none;
-    cursor: pointer;
-
-    transition:
-        background 0.2s,
-        border-color 0.2s;
-}
-
-.print:hover {
-    background: #115a7b;
-    border-color: #115a7b;
-}
-
-.print svg {
-    width: 18px;
-    height: 18px;
-    flex-shrink: 0;
-}
-
-[hidden] {
-    display: none !important;
-}
-
-/* ========================================
-   MOBILE RESPONSIVE
-======================================== */
-
-@media (max-width: 760px) {
-
-    .wrap {
-        padding: 0 18px;
-    }
-
-    .logo {
-        width: 145px;
-    }
-
-    .top .wrap {
-        min-height: 70px;
-    }
-
-    .meta {
-        font-size: 9px;
-    }
-
-    .hero {
-        padding: 38px 0 30px;
-    }
-
-    .hero-grid,
-    .pricing,
-    .closing-panel {
+        --ink: #172634;
+        --muted: #526474;
+        --blue: #16749e;
+        --blue-dark: #115a7b;
+        --red: #c9302c;
+        --line: #dce4eb;
+        --paper: #f5f7fa;
+        --olive: #34432d;
+        --white: #fff;
+
+        --radius: 6px;
+        --gutter: 18px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 24px;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font: 16px/1.65 "DM Sans", Arial, sans-serif;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: Manrope, Arial, sans-serif;
+        line-height: 1.16;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      button,
+      a {
+        touch-action: manipulation;
+      }
+
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid var(--blue);
+        outline-offset: 4px;
+      }
+
+      main:focus {
+        outline: none;
+      }
+
+      .skip-link {
+        position: absolute;
+        left: 12px;
+        top: -90px;
+        z-index: 100;
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 16px;
+        border-radius: var(--radius);
+        background: var(--ink);
+        color: #fff;
+        font-size: 14px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: top 150ms ease;
+      }
+
+      .skip-link:focus {
+        top: 12px;
+      }
+
+      .wrap {
+        max-width: 1180px;
+        padding: 0 var(--gutter);
+        margin: auto;
+      }
+
+      /* ========================================
+         HEADER
+      ======================================== */
+
+      .top {
+        background: #fff;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .top .wrap {
+        min-height: 72px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .logo {
+        width: 132px;
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .meta,
+      .eyebrow {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--blue);
+      }
+
+      .meta {
+        text-align: right;
+        color: var(--muted);
+        letter-spacing: 0.1em;
+        line-height: 1.5;
+      }
+
+      /* ========================================
+         HERO
+      ======================================== */
+
+      .hero {
+        padding: 36px 0 28px;
+      }
+
+      .hero-grid {
+        display: grid;
         grid-template-columns: 1fr;
-        gap: 24px;
-    }
+        gap: 28px;
+        align-items: center;
+      }
 
-    .hero h1 {
-        font-size: 42px;
-    }
+      .hero h1 {
+        font-size: clamp(34px, 11vw, 46px);
+        letter-spacing: -0.045em;
+        margin: 14px 0 18px;
+        text-wrap: balance;
+      }
 
-    .lead {
+      .hero h1 span {
+        color: var(--blue);
+      }
+
+      .lead {
         font-size: 16px;
-    }
+        color: var(--muted);
+        max-width: 57ch;
+        text-wrap: pretty;
+      }
 
-    .cards,
-    .steps {
+      .actions {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 24px;
+      }
+
+      /* ========================================
+         BUTTONS
+      ======================================== */
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        min-height: 52px;
+        padding: 12px 20px;
+        border: 1px solid var(--blue);
+        background: var(--blue);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 15px;
+        border-radius: var(--radius);
+        text-align: center;
+        transition:
+          background 0.2s,
+          border-color 0.2s;
+      }
+
+      .btn:hover {
+        background: var(--blue-dark);
+        border-color: var(--blue-dark);
+      }
+
+      .btn.secondary {
+        background: transparent;
+        color: var(--blue);
+      }
+
+      .btn.secondary:hover {
+        background: #e5f0f5;
+      }
+
+      .btn svg {
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+      }
+
+      .note {
+        font-size: 13px;
+        color: var(--muted);
+        margin-top: 14px;
+      }
+
+      /* ========================================
+         SHOWCASE — desktop only (a phone mockup
+         inside a phone adds scroll, not value)
+      ======================================== */
+
+      .showcase {
+        display: none;
+      }
+
+      .showcase-top {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        color: var(--olive);
+        text-transform: uppercase;
+        margin-bottom: 22px;
+      }
+
+      .phone {
+        width: min(240px, 100%);
+        margin: auto;
+        border: 7px solid #25312a;
+        border-radius: 26px;
+        overflow: hidden;
+        background: #f7f5ee;
+        box-shadow: 0 20px 35px #25312a26;
+      }
+
+      .phone-head {
+        padding: 18px 12px;
+        text-align: center;
+      }
+
+      .phone-head img {
+        display: block;
+        width: 90px;
+        height: 90px;
+        object-fit: contain;
+        margin: auto;
+      }
+
+      .phone-photo {
+        width: 100%;
+        height: 140px;
+        object-fit: cover;
+        display: block;
+        background: #d6dec9;
+      }
+
+      .phone-copy {
+        padding: 16px;
+      }
+
+      .phone-title {
+        font: italic 27px/1.15 Georgia, serif;
+        color: var(--olive);
+      }
+
+      .phone-copy p {
+        font-size: 11px;
+        margin-top: 8px;
+        color: #5f6459;
+      }
+
+      .mini-rail {
+        display: flex;
+        gap: 6px;
+        margin-top: 14px;
+        overflow: hidden;
+        white-space: nowrap;
+      }
+
+      .mini-rail span {
+        font-size: 9px;
+        border: 1px solid #bcc4b4;
+        padding: 5px 8px;
+        color: var(--olive);
+      }
+
+      .mini-rail span:first-child {
+        background: var(--olive);
+        color: white;
+      }
+
+      .phone-bottom {
+        padding: 10px 16px;
+        border-top: 1px solid #d7d9cc;
+        font: italic 19px Georgia, serif;
+        color: var(--olive);
+      }
+
+      .showcase-caption {
+        text-align: center;
+        font-size: 12px;
+        color: var(--olive);
+        margin-top: 20px;
+      }
+
+      /* ========================================
+         KEY FIGURES
+      ======================================== */
+
+      .facts {
+        display: grid;
+        grid-template-columns: 1fr;
+        border: 1px solid var(--line);
+        background: white;
+      }
+
+      .fact {
+        display: flex;
+        align-items: baseline;
+        gap: 12px;
+        padding: 15px 18px;
+      }
+
+      .fact + .fact {
+        border-top: 1px solid var(--line);
+      }
+
+      .fact strong {
+        flex-shrink: 0;
+        min-width: 60px;
+        font: 800 26px Manrope, sans-serif;
+        color: var(--blue);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .fact span {
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      /* ========================================
+         SECTIONS
+      ======================================== */
+
+      .section {
+        padding: 38px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .section-head {
+        display: grid;
+        grid-template-columns: 30px 1fr;
+        gap: 8px;
+        margin-bottom: 22px;
+      }
+
+      .num {
+        font: 700 17px Manrope, sans-serif;
+        color: var(--red);
+        padding-top: 4px;
+      }
+
+      .section h2 {
+        font-size: clamp(24px, 7.4vw, 32px);
+        letter-spacing: -0.03em;
+        margin: 6px 0 10px;
+        text-wrap: balance;
+      }
+
+      .section-head p {
+        max-width: 75ch;
+        color: var(--muted);
+      }
+
+      /* ========================================
+         FEATURE CARDS
+      ======================================== */
+
+      .cards {
+        display: grid;
         grid-template-columns: 1fr;
         gap: 12px;
-    }
+      }
 
-    .fact {
-        padding: 14px 10px;
-    }
+      .card {
+        background: #fff;
+        border: 1px solid var(--line);
+        padding: 22px;
+      }
 
-    .fact strong {
-        font-size: 24px;
-    }
+      .card svg {
+        width: 28px;
+        height: 28px;
+        stroke: var(--blue);
+        fill: none;
+        stroke-width: 1.6;
+        margin-bottom: 14px;
+      }
 
-    .fact span {
-        font-size: 11px;
-    }
+      .card h3 {
+        font-size: 18px;
+        margin-bottom: 8px;
+      }
 
-    .section {
-        padding: 38px 0;
-    }
+      .card p {
+        font-size: 14px;
+        color: var(--muted);
+      }
 
-    .section-head {
-        grid-template-columns: 32px 1fr;
-        gap: 8px;
-    }
+      /* ========================================
+         DEMONSTRATION
+      ======================================== */
 
-    /* UPDATED — demonstration layout */
-
-    .demo {
+      .demo {
+        background: var(--ink);
+        color: #fff;
+        padding: 24px;
+        display: flex;
         flex-direction: column;
         align-items: stretch;
-        padding: 24px;
-    }
+        gap: 20px;
+      }
 
-    /* UPDATED — full-width demonstration CTA */
+      .demo h3 {
+        font-size: 22px;
+        margin-bottom: 8px;
+      }
 
-    .demo .btn {
-        width: 100%;
-        max-width: none;
+      .demo p {
+        color: #c5d3df;
+        max-width: 60ch;
+      }
+
+      .demo .btn {
         min-height: 54px;
-        padding: 16px 20px;
-        justify-content: center;
-        text-align: center;
-        white-space: normal;
-    }
+        padding: 14px 22px;
+        font-size: 15px;
+        box-shadow: 0 4px 16px rgba(22, 116, 158, 0.28);
+        transition:
+          background 0.2s ease,
+          border-color 0.2s ease,
+          box-shadow 0.2s ease,
+          transform 0.2s ease;
+      }
 
-    .price-card {
+      .demo .btn:hover {
+        box-shadow: 0 6px 22px rgba(22, 116, 158, 0.4);
+        transform: translateY(-2px);
+      }
+
+      .demo .btn:active {
+        transform: translateY(0);
+      }
+
+      .demo .btn:focus-visible {
+        outline: 3px solid #93c5fd;
+        outline-offset: 4px;
+      }
+
+      /* ========================================
+         PRICING
+      ======================================== */
+
+      .pricing {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .price-card {
+        background: white;
+        border: 1px solid var(--line);
         padding: 24px;
-    }
+      }
 
-    .total {
-        padding: 16px;
-    }
+      .price-card.monthly {
+        background: var(--ink);
+        color: white;
+        border-color: var(--ink);
+      }
 
-    .total strong {
-        font-size: 21px;
-    }
+      .price-card.monthly .eyebrow,
+      .price-card.monthly .sub,
+      .price-card.monthly li {
+        color: #d1dce6;
+      }
 
-    .closing-panel {
-        padding: 24px;
-    }
+      .amount {
+        font: 800 clamp(40px, 12vw, 54px) / 1 Manrope, sans-serif;
+        letter-spacing: -0.045em;
+        margin: 16px 0 6px;
+      }
 
-    .foot {
+      .amount small {
+        font: 600 15px "DM Sans", sans-serif;
+        letter-spacing: 0;
+      }
+
+      .sub {
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .price-card ul {
+        padding: 16px 0 0;
+        margin: 18px 0 0;
+        border-top: 1px solid var(--line);
+        list-style: none;
+      }
+
+      .price-card li {
+        position: relative;
+        padding: 6px 0 6px 24px;
+        font-size: 15px;
+        color: var(--muted);
+      }
+
+      .price-card li:before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        color: var(--blue);
+        font-weight: 700;
+      }
+
+      .monthly li:before {
+        color: #81c8e8;
+      }
+
+      .total {
+        display: flex;
         flex-wrap: wrap;
-    }
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        background: #e4edf3;
+        padding: 18px;
+        margin-top: 14px;
+      }
 
-    .foot-info {
-        flex: 1;
-        min-width: 180px;
-    }
+      .total strong {
+        font: 800 22px Manrope, sans-serif;
+        white-space: nowrap;
+      }
 
-    .foot .print {
-        width: 100%;
-    }
+      /* ========================================
+         IMPLEMENTATION STEPS
+      ======================================== */
 
-    .actions .btn {
-        width: 100%;
-    }
-}
+      .steps {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
 
-/* ========================================
-   ACCESSIBILITY — REDUCED MOTION
-======================================== */
+      .step {
+        border-top: 2px solid var(--blue);
+        padding: 16px 0;
+      }
 
-@media (prefers-reduced-motion: reduce) {
+      .step small {
+        color: var(--blue);
+        font-weight: 700;
+      }
 
-    html {
-        scroll-behavior: auto;
-    }
+      .step h3 {
+        font-size: 19px;
+        margin: 8px 0;
+      }
 
-    * {
-        transition: none !important;
-    }
+      .step p {
+        font-size: 14px;
+        color: var(--muted);
+      }
 
-    .demo .btn:hover,
-    .demo .btn:active {
-        transform: none;
-    }
-}
+      /* ========================================
+         CLOSING SECTION
+      ======================================== */
 
-/* ========================================
-   PRINT STYLESHEET
-======================================== */
+      .closing {
+        padding: 38px 0;
+      }
 
-@media print {
-
-    body {
+      .closing-panel {
         background: white;
-        color: black;
-        font-size: 11pt;
-    }
+        border: 1px solid var(--line);
+        padding: 24px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        align-items: center;
+      }
 
-    .wrap {
-        max-width: none;
-        padding: 0;
-    }
+      .closing h2 {
+        font-size: clamp(24px, 7.2vw, 30px);
+        margin: 8px 0 12px;
+        text-wrap: balance;
+      }
 
-    .hero,
-    .section,
-    .closing {
-        padding: 20px 0;
-    }
+      .closing p {
+        color: var(--muted);
+      }
 
-    .showcase,
-    .actions,
-    .print,
-    .closing-panel .btn,
-    .demo .btn {
-        display: none;
-    }
+      /* ========================================
+         FOOTER
+      ======================================== */
 
-    .hero-grid {
-        display: block;
-    }
-
-    .card,
-    .price-card,
-    .step,
-    .total {
-        break-inside: avoid;
-    }
-
-    .price-card.monthly,
-    .demo {
+      footer {
         background: white;
-        color: black;
-        border: 1px solid #aaa;
-    }
+        border-top: 1px solid var(--line);
+        padding: 22px 0;
+      }
 
-    .price-card.monthly .eyebrow,
-    .price-card.monthly .sub,
-    .price-card.monthly li,
-    .demo p {
-        color: #333;
-    }
+      .foot {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+        font-size: 12px;
+        color: var(--muted);
+      }
 
-    .hero h1 {
-        font-size: 36px;
-    }
+      .foot img {
+        width: 120px;
+        height: auto;
+      }
 
-    .facts,
-    .pricing {
-        grid-template-columns: repeat(2, 1fr);
-    }
+      .foot-info {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        flex: 1 1 150px;
+        min-width: 0;
+      }
 
-    .facts {
-        grid-template-columns: repeat(3, 1fr);
-    }
+      .foot-email {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        color: var(--blue);
+        font-size: 14px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: color 0.2s;
+      }
 
-    .section-head {
-        margin-bottom: 12px;
-    }
-}
+      .foot-email:hover,
+      .foot-email:active {
+        color: var(--blue-dark);
+      }
+
+      .foot .print {
+        width: 100%;
+      }
+
+      /* ========================================
+         PRINT BUTTON
+      ======================================== */
+
+      .print {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 48px;
+        padding: 10px 16px;
+        border: 1px solid var(--blue);
+        border-radius: var(--radius);
+        background: var(--blue);
+        color: var(--white);
+        font: inherit;
+        font-size: 13px;
+        font-weight: 700;
+        text-decoration: none;
+        cursor: pointer;
+        transition:
+          background 0.2s,
+          border-color 0.2s;
+      }
+
+      .print:hover {
+        background: var(--blue-dark);
+        border-color: var(--blue-dark);
+      }
+
+      .print svg {
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      /* ========================================
+         SMALL PHONES — keep the header breathable
+      ======================================== */
+
+      @media (max-width: 359px) {
+        .top .wrap {
+          gap: 10px;
+        }
+
+        .logo {
+          width: 112px;
+        }
+      }
+
+      /* ========================================
+         TABLET / DESKTOP — 761px and up
+      ======================================== */
+
+      @media (min-width: 761px) {
+        :root {
+          --gutter: 28px;
+        }
+
+        .top .wrap {
+          min-height: 86px;
+          gap: 20px;
+        }
+
+        .logo {
+          width: 190px;
+        }
+
+        .meta {
+          letter-spacing: 0.16em;
+        }
+
+        .hero {
+          padding: 72px 0 48px;
+        }
+
+        .hero-grid {
+          grid-template-columns: 1.15fr 0.85fr;
+          gap: 48px;
+        }
+
+        .hero h1 {
+          font-size: clamp(46px, 5.2vw, 68px);
+          letter-spacing: -0.055em;
+          margin: 17px 0 22px;
+        }
+
+        .lead {
+          font-size: 18px;
+        }
+
+        .actions {
+          flex-direction: row;
+          flex-wrap: wrap;
+          gap: 12px;
+          margin-top: 28px;
+        }
+
+        .btn {
+          width: auto;
+        }
+
+        .showcase {
+          display: block;
+        }
+
+        .facts {
+          grid-template-columns: repeat(3, 1fr);
+        }
+
+        .fact {
+          display: block;
+          padding: 24px 28px;
+        }
+
+        .fact + .fact {
+          border-top: 0;
+          border-left: 1px solid var(--line);
+        }
+
+        .fact strong {
+          display: block;
+          min-width: 0;
+          font-size: 32px;
+        }
+
+        .section {
+          padding: 62px 0;
+        }
+
+        .section-head {
+          grid-template-columns: 54px 1fr;
+          gap: 15px;
+          margin-bottom: 26px;
+        }
+
+        .num {
+          font-size: 18px;
+        }
+
+        .section h2 {
+          font-size: clamp(32px, 3.5vw, 40px);
+        }
+
+        .cards {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 14px;
+        }
+
+        .card {
+          padding: 26px;
+        }
+
+        .demo {
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+          gap: 24px;
+          padding: 32px;
+        }
+
+        .demo h3 {
+          font-size: 25px;
+        }
+
+        .demo .btn {
+          width: auto;
+          white-space: nowrap;
+        }
+
+        .pricing {
+          grid-template-columns: 1fr 1fr;
+          gap: 16px;
+        }
+
+        .price-card {
+          padding: 30px;
+        }
+
+        .amount {
+          font-size: clamp(54px, 6vw, 60px);
+        }
+
+        .total {
+          padding: 20px 26px;
+        }
+
+        .total strong {
+          font-size: 25px;
+        }
+
+        .steps {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 24px;
+        }
+
+        .step {
+          padding: 18px 0;
+        }
+
+        .closing {
+          padding: 48px 0;
+        }
+
+        .closing-panel {
+          grid-template-columns: 1fr auto;
+          padding: 32px;
+        }
+
+        .closing h2 {
+          font-size: 30px;
+        }
+
+        footer {
+          padding: 24px 0;
+        }
+
+        .foot {
+          flex-wrap: nowrap;
+          gap: 20px;
+        }
+
+        .foot img {
+          width: 130px;
+        }
+
+        .foot-info {
+          flex: 0 1 auto;
+        }
+
+        .foot .print {
+          width: auto;
+        }
+      }
+
+      /* ========================================
+         ACCESSIBILITY — REDUCED MOTION
+      ======================================== */
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          transition: none !important;
+          animation: none !important;
+        }
+
+        .demo .btn:hover,
+        .demo .btn:active {
+          transform: none;
+        }
+      }
+
+      /* ========================================
+         PRINT STYLESHEET
+      ======================================== */
+
+      @media print {
+        body {
+          background: white;
+          color: black;
+          font-size: 11pt;
+        }
+
+        .skip-link,
+        .wrap {
+          max-width: none;
+        }
+
+        .wrap {
+          padding: 0;
+        }
+
+        .hero,
+        .section,
+        .closing {
+          padding: 20px 0;
+        }
+
+        .showcase,
+        .actions,
+        .print,
+        .closing-panel .btn,
+        .demo .btn {
+          display: none !important;
+        }
+
+        .hero-grid {
+          display: block;
+        }
+
+        .card,
+        .price-card,
+        .step,
+        .total {
+          break-inside: avoid;
+        }
+
+        .price-card.monthly,
+        .demo {
+          background: white;
+          color: black;
+          border: 1px solid #aaa;
+        }
+
+        .price-card.monthly .eyebrow,
+        .price-card.monthly .sub,
+        .price-card.monthly li,
+        .demo p {
+          color: #333;
+        }
+
+        .hero h1 {
+          font-size: 36px;
+        }
+
+        .facts {
+          grid-template-columns: repeat(3, 1fr);
+        }
+
+        .fact {
+          display: block;
+          border-left: 0 !important;
+          border-top: 0 !important;
+        }
+
+        .pricing {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .section-head {
+          margin-bottom: 12px;
+        }
+      }
     </style>
   </head>
   <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
     <header class="top">
       <div class="wrap">
         <img
           class="logo"
           src="https://dinepa.numerech.net/logo-numerech.png"
           alt="Numerech"
+          width="190"
+          height="41"
         />
         <div class="meta">
           Proposition commerciale<br />Préparée pour Pistachio · 2026
         </div>
       </div>
     </header>
-    <main>
+    <main id="contenu" tabindex="-1">
       <section class="hero">
         <div class="wrap hero-grid">
           <div>
@@ -980,22 +1110,49 @@ footer {
               identité et accessible depuis le téléphone de vos clients.
             </p>
             <div class="actions">
-              <a
-                class="btn demo-link"
-                href="./menu.html"
-                rel="noopener"
-                >Découvrir votre menu numérique ↗</a
-              ><a class="btn secondary" href="#offre">Voir notre offre ↓</a>
+              <a class="btn" href="./menu.html" rel="noopener">
+                Découvrir votre menu numérique
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </a>
+              <a class="btn secondary" href="#offre">
+                Voir notre offre
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 5v14M6 13l6 6 6-6" />
+                </svg>
+              </a>
             </div>
             <p class="note">
               Une démonstration personnalisée, à découvrir sans engagement.
             </p>
           </div>
-          <div class="showcase">
+          <div
+            class="showcase"
+            role="img"
+            aria-label="Aperçu illustratif du menu numérique Pistachio sur téléphone"
+          >
             <div class="showcase-top">
-              <span>Concept personnalisé</span><span>Mobile first</span>
+              <span>Concept personnalisé</span
+              ><span lang="en">Mobile first</span>
             </div>
-            <div class="phone" aria-label="Aperçu illustratif du menu">
+            <div class="phone">
               <div class="phone-head">
                 <img
                   src="./assets/img/cp-logo-mark-240.webp"
@@ -1013,13 +1170,13 @@ footer {
                 onerror="this.style.visibility = 'hidden'"
               />
               <div class="phone-copy">
-                <h3>Something for every craving.</h3>
-                <p>Discover our flavors.</p>
-                <div class="mini-rail">
+                <p class="phone-title" lang="en">Something for every craving.</p>
+                <p lang="en">Discover our flavors.</p>
+                <div class="mini-rail" lang="en">
                   <span>Full Menu</span><span>Breakfast</span><span>Pasta</span>
                 </div>
               </div>
-              <div class="phone-bottom">The Menu.</div>
+              <div class="phone-bottom" lang="en">The Menu.</div>
             </div>
             <p class="showcase-caption">
               Aperçu illustratif · Pistachio Café-Bistro
@@ -1056,7 +1213,7 @@ footer {
           </div>
           <div class="cards">
             <article class="card">
-              <svg viewBox="0 0 24 24">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
                 <rect x="6" y="2" width="12" height="20" rx="2" />
                 <path d="M10 18h4" />
               </svg>
@@ -1067,7 +1224,7 @@ footer {
               </p>
             </article>
             <article class="card">
-              <svg viewBox="0 0 24 24">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
                 <rect x="2" y="2" width="7" height="7" />
                 <rect x="15" y="2" width="7" height="7" />
                 <rect x="2" y="15" width="7" height="7" />
@@ -1080,7 +1237,7 @@ footer {
               </p>
             </article>
             <article class="card">
-              <svg viewBox="0 0 24 24">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="m4 16 12-12 4 4L8 20H4zM13 7l4 4" />
               </svg>
               <h3>Un menu évolutif</h3>
@@ -1115,12 +1272,20 @@ footer {
                 téléphone.
               </p>
             </div>
-            <a
-              class="btn demo-link"
-              href="./pistachio.html"
-              rel="noopener"
-              >Ouvrir la démonstration ↗</a
-            >
+            <a class="btn" href="./menu.html" rel="noopener">
+              Ouvrir la démonstration
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" />
+              </svg>
+            </a>
           </div>
         </div>
       </section>
@@ -1229,12 +1394,20 @@ footer {
                 Solutions Technologiques · Numerech
               </p>
             </div>
-            <a
-              class="btn demo-link"
-              href="./menu.html"
-              rel="noopener"
-              >Découvrir le menu ↗</a
-            >
+            <a class="btn" href="./menu.html" rel="noopener">
+              Découvrir le menu
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" />
+              </svg>
+            </a>
           </div>
         </div>
       </section>
@@ -1244,6 +1417,8 @@ footer {
         <img
           src="https://dinepa.numerech.net/logo-numerech.png"
           alt="Numerech"
+          width="130"
+          height="28"
         />
         <div class="foot-info">
           <span>Proposition destinée à Pistachio Café-Bistro · 2026</span
@@ -1270,11 +1445,6 @@ footer {
       </div>
     </footer>
     <script>
-      // Replace with the public HTTPS demo URL when deploying separately.
-      const CONFIG = { demoUrl: "./menu.html" };
-      document.querySelectorAll(".demo-link").forEach((link) => {
-        link.href = CONFIG.demoUrl;
-      });
       document
         .getElementById("print")
         .addEventListener("click", () => window.print());

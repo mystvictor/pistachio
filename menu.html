@@ -2,11 +2,18 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
     <meta name="theme-color" content="#f7f5ee" />
 
     <title>Pistachio Café-Bistro | Menu</title>
-    <link rel="icon" href="./assets/img/cp-logo.jpg" type="image/webp" />
+    <link
+      rel="icon"
+      href="./assets/img/cp-logo-mark-240.webp"
+      type="image/webp"
+    />
 
     <meta
       name="description"
@@ -20,7 +27,10 @@
       property="og:description"
       content="Something for every craving. Discover our menu."
     />
-    <meta property="og:image" content="./assets/img/cp-hero-1-960.jpg" />
+    <meta
+      property="og:image"
+      content="https://pistachio.numerech.net/assets/img/cp-hero-1-960.jpg"
+    />
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -90,6 +100,7 @@
       h2,
       h3,
       h4,
+      h5,
       p,
       figure,
       ul {
@@ -110,10 +121,12 @@
       button {
         cursor: pointer;
         touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
       }
 
       a {
         touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
       }
 
       img {
@@ -401,19 +414,34 @@
         min-width: 0;
       }
 
-      .rail::after {
+      .rail::after,
+      .rail::before {
         content: "";
         position: absolute;
         inset-block: 0;
-        right: 0;
+        z-index: 1;
         width: 32px;
-        background: linear-gradient(to right, transparent, var(--cream));
         pointer-events: none;
         transition: opacity var(--transition);
       }
 
+      .rail::after {
+        right: 0;
+        background: linear-gradient(to right, transparent, var(--cream));
+      }
+
+      .rail::before {
+        left: 0;
+        background: linear-gradient(to left, transparent, var(--cream));
+        opacity: 0;
+      }
+
       .rail.at-end::after {
         opacity: 0;
+      }
+
+      .rail.at-start::before {
+        opacity: 1;
       }
 
       .toolbar-inner[data-mode="search"] .rail {
@@ -429,7 +457,7 @@
         scroll-padding-inline: 4px;
         padding-block: 6px;
         scrollbar-width: none;
-        touch-action: pan-x;
+        overscroll-behavior-x: contain;
       }
 
       .category-nav::-webkit-scrollbar {
@@ -478,7 +506,9 @@
         color: var(--olive);
         font-size: 13px;
         font-weight: 600;
-        transition: border-color var(--transition);
+        transition:
+          background var(--transition),
+          border-color var(--transition);
       }
 
       .search-toggle svg {
@@ -556,6 +586,9 @@
         background: transparent;
         color: var(--olive);
         font-size: 22px;
+        transition:
+          background var(--transition),
+          color var(--transition);
       }
 
       .menu-status {
@@ -653,7 +686,7 @@
 
       .placeholder-symbol {
         font-size: 32px;
-        color: #6f7a60;
+        color: #55614a;
       }
 
       .placeholder-title {
@@ -805,6 +838,9 @@
         color: var(--cream);
         font-size: 14px;
         font-weight: 600;
+        transition:
+          background var(--transition),
+          border-color var(--transition);
       }
 
       /* DISCLAIMER */
@@ -844,7 +880,7 @@
         padding-top: 32px;
         background: var(--olive);
         color: var(--cream);
-        padding-bottom: calc(18px + env(safe-area-inset-bottom));
+        padding-bottom: calc(78px + env(safe-area-inset-bottom));
       }
 
       .footer-top {
@@ -900,6 +936,10 @@
         min-height: var(--tap);
       }
 
+      .footer-details a:not(.footer-instagram) {
+        transition: color var(--transition);
+      }
+
       .footer-instagram {
         grid-column: 1 / -1;
         display: flex;
@@ -908,7 +948,9 @@
         min-height: 52px;
         padding: 10px 12px;
         border: 1px solid #7b8971;
-        transition: background var(--transition);
+        transition:
+          background var(--transition),
+          border-color var(--transition);
       }
 
       .footer-instagram svg {
@@ -968,7 +1010,6 @@
         align-items: center;
         gap: 8px;
         padding-block: 16px;
-        padding-right: 52px;
         border-top: 1px solid #62715a;
         font-size: 12px;
         color: #c5cdb1;
@@ -977,7 +1018,15 @@
       .footer-bottom a {
         display: inline-flex;
         align-items: center;
+        gap: 6px;
         min-height: var(--tap);
+        transition: color var(--transition);
+      }
+
+      .footer-bottom a svg {
+        width: 14px;
+        height: 14px;
+        transition: transform var(--transition);
       }
 
       .footer :focus-visible {
@@ -1000,6 +1049,12 @@
         color: var(--cream);
         font-size: 20px;
         box-shadow: 0 4px 18px #00000020;
+        transition: background var(--transition);
+      }
+
+      .back-to-top svg {
+        width: 18px;
+        height: 18px;
       }
 
       /* ========================================
@@ -1062,7 +1117,7 @@
         }
 
         .hero-copy h1 {
-          font-size: clamp(60px, 6.4vw, 88px);
+          font-size: clamp(66px, 6.4vw, 88px);
           color: var(--cream);
         }
 
@@ -1133,7 +1188,7 @@
         }
 
         .menu-intro h2 {
-          font-size: clamp(60px, 8vw, 88px);
+          font-size: clamp(84px, 8vw, 92px);
         }
 
         .menu-intro > p {
@@ -1159,7 +1214,7 @@
         }
 
         .section-heading h3 {
-          font-size: clamp(44px, 5vw, 56px);
+          font-size: clamp(52px, 5vw, 56px);
         }
 
         .section-line {
@@ -1198,7 +1253,7 @@
         }
 
         .dish-name {
-          font-size: clamp(23px, 2.4vw, 28px);
+          font-size: clamp(25px, 2.8vw, 30px);
         }
 
         .menu-disclaimer {
@@ -1223,15 +1278,7 @@
         }
 
         .footer-top h2 {
-          font-size: clamp(64px, 7vw, 84px);
-        }
-
-        .footer-bottom {
-          padding-right: 0;
-        }
-
-        .photo-caption {
-          font-size: 12px;
+          font-size: clamp(68px, 7vw, 84px);
         }
       }
 
@@ -1262,7 +1309,7 @@
         }
 
         .hero-copy h1 {
-          font-size: clamp(58px, 6vw, 86px);
+          font-size: clamp(66px, 6vw, 86px);
         }
 
         .editorial-divider {
@@ -1305,10 +1352,6 @@
           font-size: clamp(19px, 2vw, 23px);
         }
 
-        .dish-name {
-          font-size: 30px;
-        }
-
         .dish-description,
         .dish-option {
           font-size: 14px;
@@ -1334,24 +1377,49 @@
         }
 
         .social-link:hover {
-          color: var(--gold);
+          color: #7d6438;
         }
 
         .hero-button:hover {
-          background: var(--cream);
-          color: var(--olive);
+          background: var(--olive);
+          color: var(--cream);
+          border-color: var(--olive);
+        }
+
+        /* On the olive hero panel the fill flips the other way. */
+        @media (min-width: 700px) {
+          .hero-button:hover {
+            background: var(--cream);
+            color: var(--olive);
+            border-color: var(--cream);
+          }
         }
 
         .footer-instagram:hover {
           background: var(--olive-dark);
+          border-color: var(--sage);
         }
 
-        .footer-details a:hover {
-          text-decoration: underline;
+        .footer-details a:not(.footer-instagram):hover {
+          color: #dcc9a4;
         }
 
         .footer-bottom a:hover {
-          color: var(--white);
+          color: #dcc9a4;
+        }
+
+        .footer-bottom a:hover svg {
+          transform: translateY(-2px);
+        }
+
+        .search-toggle:hover,
+        .clear-search:hover {
+          background: var(--sage-light);
+        }
+
+        .back-to-top:hover,
+        .reset-button:hover {
+          background: var(--olive-dark);
         }
 
         .category-photo img {
@@ -1361,6 +1429,57 @@
         .section-visual:hover .category-photo img {
           transform: scale(1.035);
         }
+      }
+
+      /* ========================================
+           PRESS FEEDBACK — also fires on touch
+        ======================================== */
+
+      .category-button:active,
+      .search-toggle:active,
+      .clear-search:active,
+      .hero-button:active,
+      .reset-button:active,
+      .footer-instagram:active,
+      .back-to-top:active,
+      .back-to-offer:active {
+        transform: translateY(1px);
+      }
+
+      .hero-button:active {
+        background: var(--sage-light);
+        color: var(--olive);
+        border-color: var(--sage);
+      }
+
+      .category-button:active {
+        background: var(--sage-light);
+        border-color: var(--olive);
+      }
+
+      .category-button[aria-pressed="true"]:active {
+        background: var(--olive-dark);
+        border-color: var(--olive-dark);
+      }
+
+      .search-toggle:active,
+      .clear-search:active {
+        background: var(--sage-light);
+      }
+
+      .reset-button:active,
+      .back-to-top:active,
+      .footer-instagram:active {
+        background: var(--olive-dark);
+      }
+
+      .footer-details a:not(.footer-instagram):active,
+      .footer-bottom a:active {
+        color: #c9b48c;
+      }
+
+      .social-link:active {
+        color: #7d6438;
       }
 
       /* ========================================
@@ -1519,7 +1638,7 @@
       }
 
       .back-to-offer:active {
-        transform: translateY(0);
+        transform: translateY(1px);
       }
 
       @media (min-width: 700px) {
@@ -2400,20 +2519,20 @@
               </figcaption>
             </figure>
             <div class="section-dishes">
-              <p class="dish-group">Signature Sauces</p>
+              <h4 class="dish-group">Signature Sauces</h4>
               <article class="dish" data-search="bolognaise signature sauces">
                 <div class="dish-top">
-                  <h4 class="dish-name">Bolognaise</h4>
+                  <h5 class="dish-name">Bolognaise</h5>
                 </div>
               </article>
               <article class="dish" data-search="marinara signature sauces">
                 <div class="dish-top">
-                  <h4 class="dish-name">Marinara</h4>
+                  <h5 class="dish-name">Marinara</h5>
                 </div>
               </article>
               <article class="dish" data-search="alfredo signature sauces">
                 <div class="dish-top">
-                  <h4 class="dish-name">Alfredo</h4>
+                  <h5 class="dish-name">Alfredo</h5>
                 </div>
               </article>
               <article
@@ -2421,12 +2540,12 @@
                 data-search="truffle garlic alfredo signature sauces"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Truffle Garlic Alfredo</h4>
+                  <h5 class="dish-name">Truffle Garlic Alfredo</h5>
                 </div>
               </article>
               <article class="dish" data-search="pesto signature sauces">
                 <div class="dish-top">
-                  <h4 class="dish-name">Pesto</h4>
+                  <h5 class="dish-name">Pesto</h5>
                 </div>
               </article>
             </div>
@@ -2471,13 +2590,13 @@
               </figcaption>
             </figure>
             <div class="section-dishes is-two-col">
-              <p class="dish-group">Rolled Ice Cream</p>
+              <h4 class="dish-group">Rolled Ice Cream</h4>
               <article
                 class="dish"
                 data-search="choco-brownie blast rolled ice cream"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Choco-Brownie Blast</h4>
+                  <h5 class="dish-name">Choco-Brownie Blast</h5>
                 </div>
               </article>
               <article
@@ -2485,7 +2604,7 @@
                 data-search="cookie monster rolled ice cream"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Cookie Monster</h4>
+                  <h5 class="dish-name">Cookie Monster</h5>
                 </div>
               </article>
               <article
@@ -2493,7 +2612,7 @@
                 data-search="salted caramel rolled ice cream"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Salted Caramel</h4>
+                  <h5 class="dish-name">Salted Caramel</h5>
                 </div>
               </article>
               <article
@@ -2501,7 +2620,7 @@
                 data-search="nutella swirl rolled ice cream"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Nutella Swirl</h4>
+                  <h5 class="dish-name">Nutella Swirl</h5>
                 </div>
               </article>
               <article
@@ -2509,7 +2628,7 @@
                 data-search="strawberry cheesecake rolled ice cream"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Strawberry Cheesecake</h4>
+                  <h5 class="dish-name">Strawberry Cheesecake</h5>
                 </div>
               </article>
               <article
@@ -2517,7 +2636,7 @@
                 data-search="snicker doodle rolled ice cream"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Snicker Doodle</h4>
+                  <h5 class="dish-name">Snicker Doodle</h5>
                 </div>
               </article>
               <article
@@ -2525,23 +2644,23 @@
                 data-search="cookies n’ cream rolled ice cream"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Cookies N’ Cream</h4>
+                  <h5 class="dish-name">Cookies N’ Cream</h5>
                 </div>
               </article>
-              <p class="dish-group">Regular Ice Cream</p>
+              <h4 class="dish-group">Regular Ice Cream</h4>
               <article class="dish" data-search="vanilla regular ice cream">
                 <div class="dish-top">
-                  <h4 class="dish-name">Vanilla</h4>
+                  <h5 class="dish-name">Vanilla</h5>
                 </div>
               </article>
               <article class="dish" data-search="chocolate regular ice cream">
                 <div class="dish-top">
-                  <h4 class="dish-name">Chocolate</h4>
+                  <h5 class="dish-name">Chocolate</h5>
                 </div>
               </article>
               <article class="dish" data-search="oreo regular ice cream">
                 <div class="dish-top">
-                  <h4 class="dish-name">Oreo</h4>
+                  <h5 class="dish-name">Oreo</h5>
                 </div>
               </article>
               <article
@@ -2549,7 +2668,7 @@
                 data-search="strachiatella regular ice cream"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Strachiatella</h4>
+                  <h5 class="dish-name">Strachiatella</h5>
                 </div>
               </article>
               <article
@@ -2557,7 +2676,7 @@
                 data-search="dulce de leche regular ice cream"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Dulce de Leche</h4>
+                  <h5 class="dish-name">Dulce de Leche</h5>
                 </div>
               </article>
               <article
@@ -2565,39 +2684,39 @@
                 data-search="pistache peyi regular ice cream"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Pistache Peyi</h4>
+                  <h5 class="dish-name">Pistache Peyi</h5>
                 </div>
               </article>
               <article class="dish" data-search="strawberry regular ice cream">
                 <div class="dish-top">
-                  <h4 class="dish-name">Strawberry</h4>
+                  <h5 class="dish-name">Strawberry</h5>
                 </div>
               </article>
-              <p class="dish-group">Soft Serve</p>
+              <h4 class="dish-group">Soft Serve</h4>
               <article class="dish" data-search="vanilla soft serve">
                 <div class="dish-top">
-                  <h4 class="dish-name">Vanilla</h4>
+                  <h5 class="dish-name">Vanilla</h5>
                 </div>
               </article>
               <article class="dish" data-search="chocolate soft serve">
                 <div class="dish-top">
-                  <h4 class="dish-name">Chocolate</h4>
+                  <h5 class="dish-name">Chocolate</h5>
                 </div>
               </article>
               <article class="dish" data-search="choco-van mix soft serve">
                 <div class="dish-top">
-                  <h4 class="dish-name">Choco-Van Mix</h4>
+                  <h5 class="dish-name">Choco-Van Mix</h5>
                 </div>
               </article>
-              <p class="dish-group">Milkshakes</p>
+              <h4 class="dish-group">Milkshakes</h4>
               <article class="dish" data-search="choco-oreo milkshakes">
                 <div class="dish-top">
-                  <h4 class="dish-name">Choco-Oreo</h4>
+                  <h5 class="dish-name">Choco-Oreo</h5>
                 </div>
               </article>
               <article class="dish" data-search="cookie monster milkshakes">
                 <div class="dish-top">
-                  <h4 class="dish-name">Cookie Monster</h4>
+                  <h5 class="dish-name">Cookie Monster</h5>
                 </div>
               </article>
               <article
@@ -2605,17 +2724,17 @@
                 data-search="the hulk dulce de leche milkshakes"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">The Hulk Dulce de Leche</h4>
+                  <h5 class="dish-name">The Hulk Dulce de Leche</h5>
                 </div>
               </article>
               <article class="dish" data-search="nutella swirl milkshakes">
                 <div class="dish-top">
-                  <h4 class="dish-name">Nutella Swirl</h4>
+                  <h5 class="dish-name">Nutella Swirl</h5>
                 </div>
               </article>
               <article class="dish" data-search="snicker doodle milkshakes">
                 <div class="dish-top">
-                  <h4 class="dish-name">Snicker Doodle</h4>
+                  <h5 class="dish-name">Snicker Doodle</h5>
                 </div>
               </article>
               <article
@@ -2623,7 +2742,7 @@
                 data-search="salted caramel pretzel milkshakes"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Salted Caramel Pretzel</h4>
+                  <h5 class="dish-name">Salted Caramel Pretzel</h5>
                 </div>
               </article>
               <article
@@ -2631,7 +2750,7 @@
                 data-search="strawberry happiness milkshakes"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Strawberry Happiness</h4>
+                  <h5 class="dish-name">Strawberry Happiness</h5>
                 </div>
               </article>
             </div>
@@ -2676,13 +2795,13 @@
               </figcaption>
             </figure>
             <div class="section-dishes">
-              <p class="dish-group">Other Desserts</p>
+              <h4 class="dish-group">Other Desserts</h4>
               <article
                 class="dish"
                 data-search="brownie a la mode other desserts"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Brownie à la mode</h4>
+                  <h5 class="dish-name">Brownie à la mode</h5>
                 </div>
               </article>
               <article
@@ -2690,12 +2809,12 @@
                 data-search="chocolate cake a la mode other desserts"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Chocolate Cake à la mode</h4>
+                  <h5 class="dish-name">Chocolate Cake à la mode</h5>
                 </div>
               </article>
               <article class="dish" data-search="carrot cake other desserts">
                 <div class="dish-top">
-                  <h4 class="dish-name">Carrot Cake</h4>
+                  <h5 class="dish-name">Carrot Cake</h5>
                 </div>
               </article>
               <article
@@ -2703,9 +2822,9 @@
                 data-search="caramel popcorn &amp; vanilla ice cream other desserts"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">
+                  <h5 class="dish-name">
                     Caramel Popcorn &amp; Vanilla Ice Cream
-                  </h4>
+                  </h5>
                 </div>
               </article>
               <article
@@ -2713,7 +2832,7 @@
                 data-search="coconut macarons (bag of 3) other desserts"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Coconut Macarons (bag of 3)</h4>
+                  <h5 class="dish-name">Coconut Macarons (bag of 3)</h5>
                 </div>
               </article>
               <article
@@ -2721,16 +2840,16 @@
                 data-search="fried oreos (to share!) other desserts"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Fried Oreos (To Share!)</h4>
+                  <h5 class="dish-name">Fried Oreos (To Share!)</h5>
                 </div>
               </article>
-              <p class="dish-group">Crêpes Sucrées</p>
+              <h4 class="dish-group">Crêpes Sucrées</h4>
               <article
                 class="dish"
                 data-search="straw-nana nutella crepes sucrees"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Straw-Nana Nutella</h4>
+                  <h5 class="dish-name">Straw-Nana Nutella</h5>
                 </div>
               </article>
               <article
@@ -2738,7 +2857,7 @@
                 data-search="double-choco brownie crepes sucrees"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Double-Choco Brownie</h4>
+                  <h5 class="dish-name">Double-Choco Brownie</h5>
                 </div>
               </article>
               <article
@@ -2746,7 +2865,7 @@
                 data-search="simple a la mode crepes sucrees"
               >
                 <div class="dish-top">
-                  <h4 class="dish-name">Simple à la mode</h4>
+                  <h5 class="dish-name">Simple à la mode</h5>
                 </div>
               </article>
             </div>
@@ -2929,7 +3048,20 @@
 
         <div class="footer-bottom">
           <span>Pistachio Café-Bistro · Menu preview</span>
-          <a href="#top">Back to top ↑</a>
+          <a href="#top">
+            Back to top
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 19V5M5 12l7-7 7 7" />
+            </svg>
+          </a>
         </div>
       </div>
 
@@ -2939,6 +3071,7 @@
         class="back-to-offer"
         lang="fr"
         aria-label="Retour à la proposition commerciale de Numerech"
+        hidden
       >
         <svg
           viewBox="0 0 24 24"
@@ -2963,13 +3096,27 @@
       aria-label="Back to top"
       hidden
     >
-      ↑
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
     </button>
 
     <noscript>
       <style>
         .search-toggle {
           display: none !important;
+        }
+
+        .back-to-offer {
+          display: inline-flex !important;
         }
       </style>
     </noscript>
@@ -3007,6 +3154,7 @@
         var emptyState = qs("#emptyState");
         var resetMenu = qs("#resetMenu");
         var backToTop = qs("#backToTop");
+        var backToOffer = qs(".back-to-offer");
 
         var state = { category: "all", query: "" };
         var debounceTimer = null;
@@ -3025,8 +3173,62 @@
             : "smooth";
         }
 
-        function scrollToToolbar() {
-          toolbar.scrollIntoView({ behavior: motion(), block: "start" });
+        /* Index each dish against its section and group label as well as its
+           own text, so searching a category name ("pasta", "cocktail")
+           returns that category instead of nothing. */
+        function buildSearchIndex() {
+          sections.forEach(function (section) {
+            var heading = qs(".section-heading h3", section);
+            var label = normalize(heading ? heading.textContent : "");
+            var group = "";
+            var list = qs(".section-dishes", section);
+
+            if (!list) {
+              return;
+            }
+
+            Array.prototype.forEach.call(list.children, function (node) {
+              if (node.classList.contains("dish-group")) {
+                group = normalize(node.textContent);
+                return;
+              }
+
+              if (node.classList.contains("dish")) {
+                node._haystack =
+                  label +
+                  " " +
+                  group +
+                  " " +
+                  normalize(node.getAttribute("data-search") || "");
+              }
+            });
+          });
+        }
+
+        function firstVisibleSection() {
+          for (var i = 0; i < sections.length; i += 1) {
+            if (!sections[i].hidden) {
+              return sections[i];
+            }
+          }
+
+          return null;
+        }
+
+        /* Scroll to the first visible section, not the sticky toolbar: a
+           sticky element is already pinned, so scrollIntoView() on it is a
+           no-op and the page only clamps to the new document height. */
+        function scrollToMenuStart() {
+          var target = firstVisibleSection();
+
+          if (!target) {
+            return;
+          }
+
+          var offset = toolbar.offsetHeight + 8;
+          var top = target.getBoundingClientRect().top + window.scrollY - offset;
+
+          window.scrollTo({ top: Math.max(0, top), behavior: motion() });
         }
 
         function syncUrl() {
@@ -3068,7 +3270,9 @@
             var sectionCount = 0;
 
             dishes.forEach(function (dish) {
-              var haystack = dish.getAttribute("data-search") || "";
+              var haystack =
+                dish._haystack ||
+                normalize(dish.getAttribute("data-search") || "");
               var visible =
                 categoryMatch && (!query || haystack.indexOf(query) !== -1);
 
@@ -3151,12 +3355,13 @@
           syncCategoryButtons();
           applyFilters();
           centerCategory(button);
-          scrollToToolbar();
+          scrollToMenuStart();
         });
 
         function updateRailFade() {
           var max = nav.scrollWidth - nav.clientWidth;
           rail.classList.toggle("at-end", nav.scrollLeft >= max - 2);
+          rail.classList.toggle("at-start", nav.scrollLeft <= 2);
         }
 
         nav.addEventListener("scroll", updateRailFade, { passive: true });
@@ -3203,6 +3408,16 @@
           if (event.key === "Escape") {
             setSearch(false);
             searchToggle.focus();
+            return;
+          }
+
+          if (event.key === "Enter") {
+            event.preventDefault();
+            window.clearTimeout(debounceTimer);
+            state.query = searchInput.value;
+            applyFilters();
+            searchInput.blur();
+            scrollToMenuStart();
           }
         });
 
@@ -3226,13 +3441,18 @@
           syncCategoryButtons();
           nav.scrollTo({ left: 0, behavior: motion() });
           applyFilters();
-          scrollToToolbar();
+          scrollToMenuStart();
         });
 
         /* ---------- BACK TO TOP ---------- */
 
         function updateBackToTop() {
           backToTop.hidden = window.scrollY < 600;
+
+          /* Keep the return link off the hero CTA on first paint. */
+          if (backToOffer) {
+            backToOffer.hidden = window.scrollY < 480;
+          }
         }
 
         window.addEventListener("scroll", updateBackToTop, { passive: true });
@@ -3278,6 +3498,7 @@
         }
 
         readUrl();
+        buildSearchIndex();
         syncCategoryButtons();
         applyFilters();
         updateRailFade();
